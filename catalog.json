@@ -1,0 +1,508 @@
+{
+  "version": 5,
+  "title": "Azul Niwas Kitchen",
+  "primaryViews": ["v1", "v3", "v5"],
+  "defaults": {
+    "view": "v1",
+    "light": "morning",
+    "roomState": "tidy",
+    "compare": false,
+    "section": "countertop",
+    "insideView": null,
+    "values": {
+      "stone": "quartz",
+      "hardware": "bronze",
+      "lightRings": "match",
+      "windowPlants": true,
+      "counterEnd": "waterfall",
+      "hood": "hauslane",
+      "impulse": "conv_mw",
+      "mainPreview": "closed",
+      "cubby": "breville",
+      "cubbyInside": "closed",
+      "sinkSize": "24",
+      "dw": "bosch",
+      "featBoard": true,
+      "featMat": true,
+      "featSoaps": true,
+      "featRinser": true,
+      "dishCab": "drying",
+      "pantryDoor": "split",
+      "fridgeBot": "wine",
+      "fridgeFinish": "white",
+      "fridgeShelves": "1",
+      "fridgeOpen": false,
+      "pantryWall": "shelves",
+      "sideGlass": "satin",
+      "sideLower": "shallow"
+    }
+  },
+  "views": [
+    {
+      "id": "v1",
+      "label": "Main Kitchen",
+      "primary": true,
+      "w": 1344,
+      "h": 756,
+      "todaySrc": "img/hall-today.jpg",
+      "baseTemplate": "layers/v1_{light}_{stone}.jpg",
+      "messyTemplate": "layers/v1_{light}_messy.png",
+      "layers": [
+        { "when": { "hood": "hauslane" }, "src": "layers/v1_{light}_hood_hauslane.png" },
+        { "when": { "hood": "zephyr" }, "src": "layers/v1_{light}_hood_zephyr.png" },
+        { "when": { "hood": "slim" }, "src": "layers/v1_{light}_hood_slim.png" },
+        { "when": { "impulse": "conv_mw", "mainPreview": "closed" }, "src": "layers/v1_{light}_imp_conv_mw.png" },
+        { "when": { "impulse": "speed", "mainPreview": "closed" }, "src": "layers/v1_{light}_imp_speed.png" },
+        { "when": { "impulse": "pans", "mainPreview": "closed" }, "src": "layers/v1_{light}_imp_pans.png" },
+        { "when": { "mainPreview": "cooktop" }, "src": "layers/v1_{light}_open_imp.png" },
+        { "when": { "mainPreview": "trash" }, "src": "layers/v1_{light}_open_trash.png" },
+        { "when": { "counterEnd": "waterfall", "stone": "quartz" }, "src": "layers/v1_{light}_end_waterfall.png" },
+        { "when": { "dw": "dishdrawer" }, "src": "layers/v1_{light}_dw_dishdrawer.png" },
+        { "when": { "windowPlants": true }, "src": "layers/v1_{light}_plants.png" },
+        { "when": { "hardware": "black" }, "src": "layers/v1_{light}_hw_black.png" },
+        { "when": { "lightRings": "match", "hardware": "bronze" }, "src": "layers/v1_{light}_rings_brass.png" },
+        { "when": { "lightRings": "match", "hardware": "black" }, "src": "layers/v1_{light}_rings_black.png" },
+        { "when": { "cubby": "fulldoors", "hardware": "bronze" }, "src": "layers/v1_{light}_cubby_fulldoors.png" },
+        { "when": { "cubby": "fulldoors", "hardware": "black" }, "src": "layers/v1_{light}_cubby_fulldoors_black.png" },
+        { "when": { "cubby": "garage", "hardware": "bronze" }, "src": "layers/v1_{light}_cubby_garage.png" },
+        { "when": { "cubby": "garage", "hardware": "black" }, "src": "layers/v1_{light}_cubby_garage_black.png" }
+      ],
+      "hotspots": [
+        { "label": "Stove & Hood", "section": "cooking", "rect": [41, 20, 54, 46] },
+        { "label": "Under Cooktop", "section": "cooking", "rect": [41, 58, 53, 80] },
+        { "label": "Narrow Trash", "section": "sink", "openInside": "narrow", "rect": [53, 58, 56, 76] },
+        { "label": "Corner Sink (Zoom)", "section": "sink", "zoomView": "v2", "rect": [54, 49, 62, 60] },
+        { "label": "Dishwasher", "section": "sink", "zoomView": "v2", "rect": [61, 60, 69, 82] },
+        { "label": "Breville Cubby", "section": "cooking", "rect": [65, 37, 76, 49] },
+        { "label": "Countertop", "section": "countertop", "rect": [69, 57, 91, 72] },
+        { "label": "Side Counter", "section": "side", "zoomView": "v5", "rect": [7, 58, 26, 95] }
+      ]
+    },
+    {
+      "id": "v3",
+      "label": "Fridge Side",
+      "primary": true,
+      "w": 1344,
+      "h": 756,
+      "todaySrc": "img/fridge-today.jpg",
+      "baseTemplate": "layers/v3_{light}_base.jpg",
+      "messyTemplate": null,
+      "layers": [
+        { "when": { "pantryDoor": "inward" }, "src": "layers/v3_{light}_door_inward.png" },
+        { "when": { "pantryDoor": "bifold" }, "src": "layers/v3_{light}_door_bifold.png" },
+        { "when": { "fridgeBot": "drawers2" }, "src": "layers/v3_{light}_bot_2drawers.png" },
+        { "when": { "fridgeBot": "drawers3" }, "src": "layers/v3_{light}_bot_3drawers.png" },
+        { "when": { "fridgeBot": "drawer1" }, "src": "layers/v3_{light}_bot_1drawer.png" },
+        { "when": { "fridgeFinish": "accent", "fridgeOpen": false }, "src": "layers/v3_{light}_mid_accent.png" },
+        { "when": { "fridgeOpen": true }, "src": "layers/v3_{light}_mid_pullout.png" },
+        { "when": { "fridgeShelves": "1", "fridgeFinish": "accent" }, "src": "layers/v3_{light}_top_accent_1s.png" },
+        { "when": { "fridgeShelves": "2", "fridgeFinish": "white" }, "src": "layers/v3_{light}_top_white_2s.png" },
+        { "when": { "fridgeShelves": "2", "fridgeFinish": "accent" }, "src": "layers/v3_{light}_top_accent_2s.png" },
+        { "when": { "fridgeShelves": "closed" }, "src": "layers/v3_{light}_top_closed.png" }
+      ],
+      "hotspots": [
+        { "label": "Pantry Door & Wall", "section": "pantry", "zoomView": "v4", "rect": [7, 22, 30, 91] },
+        { "label": "Fridge Wall (Zoom)", "section": "fridge", "openInside": "fridgeCoffee", "rect": [50, 24, 58, 84] }
+      ]
+    },
+    {
+      "id": "v5",
+      "label": "Side Counter",
+      "primary": true,
+      "w": 675,
+      "h": 1200,
+      "todaySrc": "img/side-today.jpg",
+      "baseTemplate": "layers/v5_{light}_base.jpg",
+      "messyTemplate": null,
+      "layers": [
+        { "when": { "sideGlass": "narrowreed" }, "src": "layers/v5_{light}_glass_narrowreed.png" },
+        { "when": { "sideGlass": "widereed" }, "src": "layers/v5_{light}_glass_widereed.png" },
+        { "when": { "sideLower": "deeper_wine" }, "src": "layers/v5_{light}_lower_deeper_wine.png" },
+        { "when": { "counterEnd": "waterfall", "stone": "quartz" }, "src": "layers/v5_{light}_end_waterfall.png" }
+      ],
+      "hotspots": [
+        { "label": "Upper Glass", "section": "side", "rect": [18, 17, 99, 50] },
+        { "label": "Lower Cabinets", "section": "side", "rect": [19, 58, 99, 90] }
+      ]
+    },
+    {
+      "id": "v2",
+      "label": "Corner Sink",
+      "primary": false,
+      "parentView": "v1",
+      "w": 675,
+      "h": 1200,
+      "todaySrc": "img/corner-today.jpg",
+      "baseTemplate": "layers/v2_{light}_base.jpg",
+      "messyTemplate": null,
+      "layers": [
+        { "when": { "sinkSize": "21" }, "src": "layers/v2_{light}_sink_21.png" },
+        { "when": { "sinkSize": "26" }, "src": "layers/v2_{light}_sink_26.png" },
+        { "when": { "featBoard": true, "sinkSize": "24" }, "src": "layers/v2_{light}_feat_board.png" },
+        { "when": { "featBoard": true, "sinkSize": "26" }, "src": "layers/v2_{light}_feat_board.png" },
+        { "when": { "featMat": true, "sinkSize": "24" }, "src": "layers/v2_{light}_feat_mat.png" },
+        { "when": { "featMat": true, "sinkSize": "26" }, "src": "layers/v2_{light}_feat_mat.png" },
+        { "when": { "featSoaps": true }, "src": "layers/v2_{light}_feat_soaps.png" },
+        { "when": { "featRinser": true }, "src": "layers/v2_{light}_feat_rinser.png" },
+        { "when": { "windowPlants": true }, "src": "layers/v2_{light}_plants.png" },
+        { "when": { "dw": "dishdrawer" }, "src": "layers/v2_{light}_dw_dishdrawer.png" }
+      ],
+      "hotspots": [
+        { "label": "Open Narrow Trash", "section": "sink", "openInside": "narrow", "rect": [27, 63, 39, 86] },
+        { "label": "Open Dish Cabinet", "section": "sink", "openInside": "dishCab", "rect": [55, 19, 81, 48] },
+        { "label": "Open Dishwasher", "section": "sink", "openInside": "dw", "rect": [56, 65, 97, 98] }
+      ]
+    },
+    {
+      "id": "v4",
+      "label": "Pantry Wall",
+      "primary": false,
+      "parentView": "v3",
+      "w": 675,
+      "h": 1200,
+      "todaySrc": "img/pantry-front-today.jpg",
+      "baseTemplate": "layers/v4_{light}_{pantryWall}.jpg",
+      "messyTemplate": null,
+      "layers": [],
+      "hotspots": [
+        { "label": "Pantry Wall", "section": "pantry", "rect": [22, 20, 56, 75] }
+      ]
+    }
+  ],
+  "insideViews": {
+    "impulse": {
+      "label": "Under Cooktop",
+      "returnView": "v1",
+      "w": 675,
+      "h": 1200,
+      "variants": [
+        { "when": { "impulse": "conv_mw" }, "src": "img/open-sharp-conv-mw.jpg" },
+        { "when": { "impulse": "mw" }, "src": "img/open-mw-pan-drawer.jpg" },
+        { "when": { "impulse": "speed" }, "src": "img/open-speed-sheet-drawer.jpg" },
+        { "when": { "impulse": "pans" }, "src": "img/stove-open-pans.jpg" }
+      ]
+    },
+    "cubby": {
+      "label": "Breville Garage",
+      "returnView": "v1",
+      "w": 675,
+      "h": 1200,
+      "variants": [
+        { "when": { "cubbyInside": "puja" }, "src": "img/open-cubby-puja.jpg" },
+        { "default": true, "src": "img/open-cubby-charging.jpg" }
+      ]
+    },
+    "dw": {
+      "label": "Open Dishwasher",
+      "returnView": "v2",
+      "w": 675,
+      "h": 1200,
+      "variants": [
+        { "when": { "dw": "dishdrawer" }, "src": "img/open-dishdrawer-dw.jpg" },
+        { "default": true, "src": "img/open-bosch-dw.jpg" }
+      ]
+    },
+    "narrow": {
+      "label": "Narrow Trash",
+      "returnView": "v2",
+      "w": 675,
+      "h": 1200,
+      "variants": [
+        { "default": true, "src": "img/open-narrow-trash-full.jpg" }
+      ]
+    },
+    "dishCab": {
+      "label": "Dish Cabinet",
+      "returnView": "v2",
+      "w": 675,
+      "h": 1200,
+      "variants": [
+        { "when": { "dishCab": "standard" }, "src": "img/open-dish-cab-clean.jpg" },
+        { "when": { "dishCab": "drying" }, "src": "img/sink-finnish.jpg" }
+      ]
+    },
+    "fridgeCoffee": {
+      "label": "Pulled-Out Coffee",
+      "returnView": "v3",
+      "w": 675,
+      "h": 1200,
+      "variants": [
+        { "when": { "fridgeBot": "wine" }, "src": "img/open-fridge-coffee-wine.jpg" },
+        { "default": true, "src": "img/open-fridge-coffee-drawers.jpg" }
+      ]
+    }
+  },
+  "sections": [
+    {
+      "id": "countertop",
+      "title": "Countertop & Hardware",
+      "viewId": "v1",
+      "controls": [
+        {
+          "key": "stone",
+          "label": "Countertop",
+          "type": "grid2",
+          "options": [
+            { "value": "quartz", "label": "White Quartz", "detail": "Calacatta Gold veined white quartz across Main and Side counters", "swatch": "linear-gradient(135deg,#fbfaf6,#ede6d8,#c8b897)" },
+            { "value": "current", "label": "Current Dark", "detail": "Existing dark grey countertop kept as-is", "swatch": "#494b4a" }
+          ]
+        },
+        {
+          "key": "counterEnd",
+          "label": "Open Ends",
+          "type": "grid2",
+          "options": [
+            { "value": "flush", "label": "Flush", "detail": "Standard 1-inch eased lip on both Main and Side open ends" },
+            { "value": "waterfall", "label": "Waterfall", "detail": "Paired 45-degree mitered quartz legs on both Main and Side open ends", "disabledWhen": { "stone": "current" }, "disabledNote": "Requires White Quartz" }
+          ]
+        },
+        {
+          "key": "hardware",
+          "label": "Hardware",
+          "type": "grid2",
+          "options": [
+            { "value": "bronze", "label": "Brass", "detail": "Brushed brass pulls, faucet, and matching ceiling light rings", "swatch": "#b89b6a" },
+            { "value": "black", "label": "Matte Black", "detail": "Matte black pulls, faucet, and matching ceiling light rings", "swatch": "#232524" }
+          ]
+        },
+        {
+          "key": "lightRings",
+          "label": "Ceiling Light Rings",
+          "type": "grid2",
+          "options": [
+            { "value": "match", "label": "Match Hardware", "detail": "Brushed brass or matte black trim rings around both recessed ceiling lights" },
+            { "value": "white", "label": "Keep White", "detail": "Existing white recessed ceiling light trim rings" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cooking",
+      "title": "Stove, Hood & Cooktop",
+      "viewId": "v1",
+      "zooms": [
+        { "label": "Zoom Drawers", "insideView": "impulse" }
+      ],
+      "controls": [
+        {
+          "key": "hood",
+          "label": "Range Hood",
+          "type": "list",
+          "options": [
+            { "value": "hauslane", "label": "Matte Black", "detail": "Hauslane 30\" low-profile matte black under-cabinet hood", "url": "https://www.hauslane.com/products/uc-b018" },
+            { "value": "zephyr", "label": "Black Glass", "detail": "Zephyr 30\" glossy black-glass front matching the Impulse cooktop", "url": "https://zephyronline.com/product-category/range-hoods/under-cabinet-hoods/" },
+            { "value": "slim", "label": "Stainless", "detail": "Hauslane 30\" slim stainless under-cabinet hood", "url": "https://www.hauslane.com/products/ps18" }
+          ]
+        },
+        {
+          "key": "impulse",
+          "label": "Under Cooktop",
+          "type": "list",
+          "options": [
+            { "value": "conv_mw", "label": "Convection MW", "detail": "Sharp 24\" convection microwave drawer framed in 30\" + 4\" flat drawer · retires Breville", "url": "https://shop.sharpusa.com/24-in-built-in-smart-convection-microwave-drawer-oven-smd2499fs/" },
+            { "value": "speed", "label": "Speed Oven", "detail": "Bosch 800 30\" drop-down speed oven + 4\" flat drawer · retires Breville", "url": "https://www.bosch-home.com/us/products/cooking-and-baking/speed-ovens/HMC80152UC" },
+            { "value": "mw", "label": "MW + Pans", "detail": "30\" built-in microwave drawer + 8\" deep pan drawer · keeps Breville", "url": "https://www.sharpusa.com" },
+            { "value": "pans", "label": "Pan Drawers", "detail": "Two deep cookware drawers · keeps Breville, moves microwave to Pantry Wall" }
+          ]
+        },
+        {
+          "key": "mainPreview",
+          "label": "Main-View Open",
+          "type": "list",
+          "options": [
+            { "value": "closed", "label": "Closed", "detail": "All drawers closed in Main Kitchen view" },
+            { "value": "cooktop", "label": "Cooktop Open", "detail": "Preview under-cooktop drawers pulled open in Main Kitchen view" },
+            { "value": "trash", "label": "Trash Open", "detail": "Preview narrow pull-out trash bin open in Main Kitchen view" }
+          ]
+        },
+        {
+          "key": "cubby",
+          "label": "Breville Cubby",
+          "type": "list",
+          "options": [
+            { "value": "breville", "label": "Keep Breville", "detail": "Breville Smart Oven on matching white quartz deck", "exitInside": true },
+            { "value": "fulldoors", "label": "Full Doors", "detail": "Full-height matching white shaker doors for seamless dish storage", "exitInside": true },
+            {
+              "value": "garage",
+              "label": "Garage Door",
+              "detail": "Lift-and-tuck pocket flipper door hiding small gear or puja altar",
+              "exitInside": true,
+              "subControls": [
+                {
+                  "key": "cubbyInside",
+                  "label": "Inside Garage",
+                  "type": "list",
+                  "options": [
+                    { "value": "closed", "label": "Closed", "exitInside": true },
+                    { "value": "charging", "label": "Charging", "detail": "Docked phone, iPad, and Nutribullet on existing rear outlet", "autoInside": "cubby" },
+                    { "value": "puja", "label": "Puja Alcove", "detail": "Warm 2700K spotlighted altar on clean white quartz deck", "autoInside": "cubby" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sink",
+      "title": "Sink, Trash & Dishwasher",
+      "viewId": "v1",
+      "zooms": [
+        { "label": "Zoom Sink", "viewId": "v2" },
+        { "label": "Open Dishwasher", "insideView": "dw" },
+        { "label": "Open Trash", "insideView": "narrow" },
+        { "label": "Dish Cabinet", "insideView": "dishCab" }
+      ],
+      "controls": [
+        {
+          "key": "sinkSize",
+          "label": "Sink Size",
+          "viewOverride": "v2",
+          "type": "list",
+          "options": [
+            { "value": "21", "label": "21\" Existing", "detail": "Current 21\"×16\" bowl size · easiest ~3.5\" front reach", "exitInside": true },
+            { "value": "24", "label": "24\" Workstation", "detail": "Ruvati 24\"×19\"×10\" workstation · guaranteed comfortable ~4\" reach", "url": "https://www.ruvati.com/products/rvh8324/", "exitInside": true },
+            { "value": "26", "label": "26\" Max", "detail": "Create Good 26\"×19\"×10\" · widest fit inside 39\" corner box, deeper ~6\" front reach", "url": "https://www.creategoodsinks.com/", "exitInside": true }
+          ]
+        },
+        {
+          "label": "Sink Features",
+          "viewOverride": "v2",
+          "type": "toggles",
+          "items": [
+            { "key": "featBoard", "label": "Cutting Board", "url": "https://www.ruvati.com/products/rvh8324/", "disabledWhen": { "sinkSize": "21" }, "disabledNote": "24\"/26\" only" },
+            { "key": "featMat", "label": "Drying Mat", "url": "https://www.creategoodsinks.com/", "disabledWhen": { "sinkSize": "21" }, "disabledNote": "24\"/26\" only" },
+            { "key": "featSoaps", "label": "2 Soap Pumps" },
+            { "key": "featRinser", "label": "Glass Rinser", "url": "https://www.kraususa.com/accessories/kitchen-accessories/glass-rinser.html" },
+            { "key": "windowPlants", "label": "Window Plants" }
+          ]
+        },
+        {
+          "key": "dw",
+          "label": "Dishwasher",
+          "type": "grid2",
+          "options": [
+            { "value": "bosch", "label": "Bosch 800", "detail": "Single tub with 3rd rack & CrystalDry · best for big pots and plastic bottles", "url": "https://www.bosch-home.com/us/products/dishwashers/top-controls/SHX78CM5N" },
+            { "value": "dishdrawer", "label": "DishDrawer", "detail": "Fisher & Paykel waist-high double drawers · no shin-blocking drop door", "url": "https://www.fisherpaykel.com/us/support/dd24ddftb9" }
+          ]
+        },
+        {
+          "key": "dishCab",
+          "label": "Upper Dish Cab",
+          "type": "grid2",
+          "autoInside": "dishCab",
+          "options": [
+            { "value": "standard", "label": "Standard", "detail": "Clean standard white painted shelves for plates and bowls" },
+            { "value": "drying", "label": "Drying Rack", "detail": "304 stainless rack, Moiss stone drip tray, and quiet top soffit exhaust fan", "url": "https://www.acinfinity.com/cabinets-closets/cabinet-fan-systems/airplate-s3-quiet-cabinet-cooling-fan-6-with-speed-controller/" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fridge",
+      "title": "Fridge Wall",
+      "viewId": "v3",
+      "zooms": [
+        { "label": "Zoom Coffee", "insideView": "fridgeCoffee" }
+      ],
+      "controls": [
+        {
+          "key": "fridgeBot",
+          "label": "Lower Bay",
+          "type": "list",
+          "options": [
+            { "value": "wine", "label": "Wine Fridge", "detail": "12\" built-in front-venting Kalamera (18 bottles) · zero Side Counter demo", "url": "https://www.homedepot.com/p/Kalamera-12-in-Built-in-18-Bottle-Wine-Cooler-with-Touch-Control-KRC-18SZB/306118021" },
+            { "value": "drawers2", "label": "2 Drawers", "detail": "Two deep white shaker drawers for coffee gear and tall bottles" },
+            { "value": "drawers3", "label": "3 Drawers", "detail": "Top knock-box drawer + mid mug drawer + deep bottom drawer" },
+            { "value": "drawer1", "label": "1 + Basket", "detail": "One deep drawer above an open lower woven-basket cubby" }
+          ]
+        },
+        {
+          "label": "Coffee Shelf",
+          "type": "toggles",
+          "items": [
+            { "key": "fridgeOpen", "label": "Pull Out Coffee Tray" }
+          ]
+        },
+        {
+          "key": "fridgeShelves",
+          "label": "Upper Bay",
+          "type": "list",
+          "options": [
+            { "value": "1", "label": "1 Alcove", "detail": "Single tall spotlighted display or puja alcove" },
+            { "value": "2", "label": "2 Shelves", "detail": "Two clean open shelves for espresso cups and glassware" },
+            { "value": "closed", "label": "Closed Door", "detail": "Matching solid white shaker door for calm dust-free storage" }
+          ]
+        },
+        {
+          "key": "fridgeFinish",
+          "label": "Niche Lining",
+          "type": "grid2",
+          "options": [
+            { "value": "white", "label": "White", "detail": "Matches surrounding cabinets and doorway trim", "swatch": "#f5f4f0" },
+            { "value": "accent", "label": "Charcoal", "detail": "Deep matte slate-charcoal echoing the dark backsplash tile", "swatch": "#2f3335" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pantry",
+      "title": "Pantry Door & Wall",
+      "viewId": "v3",
+      "zooms": [
+        { "label": "Front-On Wall", "viewId": "v4" }
+      ],
+      "controls": [
+        {
+          "key": "pantryDoor",
+          "label": "Pantry Door",
+          "viewOverride": "v3",
+          "type": "list",
+          "options": [
+            { "value": "inward", "label": "Inward Glass", "detail": "28\"×80\" single fluted-glass door swinging inward · zero kitchen projection" },
+            { "value": "split", "label": "Split French", "detail": "28\"×80\" narrow double doors · half the outward swing radius" },
+            { "value": "bifold", "label": "Solid Bifold", "detail": "28\"×80\" solid-core bifold on heavy-duty quick-release track", "url": "https://johnsonhardware.com/111fd-bi-fold-door-hardware" }
+          ]
+        },
+        {
+          "key": "pantryWall",
+          "label": "33\" Wall",
+          "viewOverride": "v4",
+          "type": "list",
+          "options": [
+            { "value": "shelves", "label": "Oak Shelves", "detail": "6\"–8\" deep warm oak shelves + solid brass hanging rail · open floor" },
+            { "value": "apothecary", "label": "Apothecary", "detail": "Ultra-shallow 7\" deep surface-mounted fluted-glass spice & jar cabinet" },
+            { "value": "hutch", "label": "Mini-Hutch", "detail": "14\" deep slim base + compact GE Profile microwave · stops 12\" clear of door", "url": "https://www.geappliances.com/appliance/GE-Profile-1-1-Cu-Ft-Countertop-Microwave-Oven-PEM31SFSS" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "title": "Side Counter",
+      "viewId": "v5",
+      "controls": [
+        {
+          "key": "sideGlass",
+          "label": "Upper Glass",
+          "type": "list",
+          "options": [
+            { "value": "satin", "label": "Satin Fluted", "detail": "3/8\" acid-etched frosted flutes · highest privacy over real clutter, unlit", "url": "https://bendheim.com/glass/textured-glass/" },
+            { "value": "narrowreed", "label": "Narrow Reed", "detail": "1/8\" clear vertical pinstripes · bright daylight sparkle, unlit", "url": "https://bendheim.com/glass/textured-glass/" },
+            { "value": "widereed", "label": "Wide Reed", "detail": "3/4\" bold vertical waves · strongest architectural texture, unlit", "url": "https://bendheim.com/glass/textured-glass/" }
+          ]
+        },
+        {
+          "key": "sideLower",
+          "label": "Lower Base",
+          "type": "grid2",
+          "options": [
+            { "value": "shallow", "label": "Shallow", "detail": "Keep existing 13.5\" deep lower cabinets untouched ($0 demolition)" },
+            { "value": "deeper_wine", "label": "Wine Fridge", "detail": "Rebuild lower base 20\"–22\" deep to house a built-in 15\" wine fridge" }
+          ]
+        }
+      ]
+    }
+  ]
+}
