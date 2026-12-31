@@ -1,17 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-<meta name="theme-color" content="#0f1110" />
-<meta name="mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23171a19'/><rect x='8' y='8' width='16' height='16' rx='4' fill='%23c8a055'/></svg>" />
-<title>Azul Niwas · Kitchen</title>
-<link rel="stylesheet" href="app.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#151412">
+<title>Azul Niwas Kitchen</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f3eee5'/><path d='M7 20h18M9 20v5M23 20v5M12 14h8v6h-8z' stroke='%23211e1a' stroke-width='2.4' fill='none'/></svg>">
+<link rel="stylesheet" href="app.css">
+<link rel="preload" href="site.json" as="fetch" crossorigin>
 </head>
 <body>
-<div id="root"></div>
+<h1 class="sr">Azul Niwas Kitchen</h1>
+<main id="app">
+  <div class="top">
+    <nav class="row txt walls" aria-label="View"></nav>
+    <div class="tog" role="group" aria-label="Look">
+      <button class="chip" id="night">Night</button><button class="chip" id="messy">Messy</button><button class="chip" id="today">Today</button>
+    </div>
+  </div>
+  <div id="stage"><div id="sub" role="group" aria-label="More"></div></div>
+  <div class="deck">
+    <div class="row txt things" role="group" aria-label="Part"></div>
+    <div class="row opts" role="group" aria-label="Choices"></div>
+    <p id="info" aria-live="polite"></p>
+  </div>
+</main>
 <script src="app.js"></script>
 </body>
 </html>
