@@ -35,7 +35,7 @@
       "fridgeFinish": "white",
       "fridgeShelves": "1",
       "fridgeOpen": false,
-      "pantryWall": "shelves",
+      "pantryWall": "apothecary",
       "sideGlass": "satin",
       "sideLower": "shallow"
     }
@@ -552,9 +552,10 @@
           "viewOverride": "v4",
           "type": "list",
           "options": [
-            { "value": "shelves", "label": "Oak Shelves", "detail": "6\"–8\" deep warm oak shelves + solid brass hanging rail · open floor" },
-            { "value": "apothecary", "label": "Apothecary", "detail": "Ultra-shallow 7\" deep surface-mounted fluted-glass spice & jar cabinet" },
-            { "value": "hutch", "label": "Mini-Hutch", "detail": "14\" deep slim base + compact GE Profile microwave · stops 12\" clear of door", "url": "https://www.geappliances.com/appliance/GE-Profile-1-1-Cu-Ft-Countertop-Microwave-Oven-PEM31SFSS" }
+            { "value": "apothecary", "label": "Apothecary", "detail": "Centered shallow 7\" deep solid-door white shaker wall cabinet with drawer · hides spices, foil & wraps" },
+            { "value": "cafe", "label": "Café Board", "detail": "Brass-framed charcoal magnetic chalkboard + 6\" white quartz ledge & market rail · clears fridge notes, floor open" },
+            { "value": "utility", "label": "Oak Utility", "detail": "White-oak Shaker peg rail + fold-flat laundry/grocery landing shelf + tucked folding step-stool bay · ~6\" deep" },
+            { "value": "herbs", "label": "Herb Wall", "detail": "3-tier ceramic & brass vertical culinary herb wall + warm 2700K brass grow sconce · 7\" deep, floor open" }
           ]
         }
       ]
