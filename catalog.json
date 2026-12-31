@@ -14,6 +14,7 @@
       "hardware": "bronze",
       "lightRings": "match",
       "windowPlants": true,
+      "potRack": "bridge_grid",
       "counterEnd": "waterfall",
       "hood": "hauslane",
       "impulse": "conv_mw",
@@ -59,6 +60,10 @@
         { "when": { "counterEnd": "waterfall", "stone": "quartz" }, "src": "layers/v1_{light}_end_waterfall.png" },
         { "when": { "dw": "dishdrawer" }, "src": "layers/v1_{light}_dw_dishdrawer.png" },
         { "when": { "windowPlants": true }, "src": "layers/v1_{light}_plants.png" },
+        { "when": { "potRack": "bridge_grid", "hardware": "bronze" }, "src": "layers/v1_{light}_rack_bridge_brass.png" },
+        { "when": { "potRack": "bridge_grid", "hardware": "black" }, "src": "layers/v1_{light}_rack_bridge_black.png" },
+        { "when": { "potRack": "wall_pipes", "hardware": "bronze" }, "src": "layers/v1_{light}_rack_pipes_brass.png" },
+        { "when": { "potRack": "wall_pipes", "hardware": "black" }, "src": "layers/v1_{light}_rack_pipes_black.png" },
         { "when": { "hardware": "black" }, "src": "layers/v1_{light}_hw_black.png" },
         { "when": { "lightRings": "match", "hardware": "bronze" }, "src": "layers/v1_{light}_rings_brass.png" },
         { "when": { "lightRings": "match", "hardware": "black" }, "src": "layers/v1_{light}_rings_black.png" },
@@ -94,7 +99,8 @@
         { "when": { "fridgeBot": "drawers3" }, "src": "layers/v3_{light}_bot_3drawers.png" },
         { "when": { "fridgeBot": "drawer1" }, "src": "layers/v3_{light}_bot_1drawer.png" },
         { "when": { "fridgeFinish": "accent", "fridgeOpen": false }, "src": "layers/v3_{light}_mid_accent.png" },
-        { "when": { "fridgeOpen": true }, "src": "layers/v3_{light}_mid_pullout.png" },
+        { "when": { "fridgeOpen": true, "fridgeFinish": "white" }, "src": "layers/v3_{light}_mid_pullout_white.png" },
+        { "when": { "fridgeOpen": true, "fridgeFinish": "accent" }, "src": "layers/v3_{light}_mid_pullout.png" },
         { "when": { "fridgeShelves": "1", "fridgeFinish": "accent" }, "src": "layers/v3_{light}_top_accent_1s.png" },
         { "when": { "fridgeShelves": "2", "fridgeFinish": "white" }, "src": "layers/v3_{light}_top_white_2s.png" },
         { "when": { "fridgeShelves": "2", "fridgeFinish": "accent" }, "src": "layers/v3_{light}_top_accent_2s.png" },
@@ -145,6 +151,11 @@
         { "when": { "featSoaps": true }, "src": "layers/v2_{light}_feat_soaps.png" },
         { "when": { "featRinser": true }, "src": "layers/v2_{light}_feat_rinser.png" },
         { "when": { "windowPlants": true }, "src": "layers/v2_{light}_plants.png" },
+        { "when": { "hardware": "black" }, "src": "layers/v2_{light}_hw_black.png" },
+        { "when": { "potRack": "bridge_grid", "hardware": "bronze" }, "src": "layers/v2_{light}_rack_bridge_brass.png" },
+        { "when": { "potRack": "bridge_grid", "hardware": "black" }, "src": "layers/v2_{light}_rack_bridge_black.png" },
+        { "when": { "potRack": "wall_pipes", "hardware": "bronze" }, "src": "layers/v2_{light}_rack_pipes_brass.png" },
+        { "when": { "potRack": "wall_pipes", "hardware": "black" }, "src": "layers/v2_{light}_rack_pipes_black.png" },
         { "when": { "dw": "dishdrawer" }, "src": "layers/v2_{light}_dw_dishdrawer.png" }
       ],
       "hotspots": [
@@ -219,6 +230,19 @@
       "variants": [
         { "when": { "dishCab": "standard" }, "src": "img/open-dish-cab-clean.jpg" },
         { "when": { "dishCab": "drying" }, "src": "img/sink-finnish.jpg" }
+      ]
+    },
+    "potRackFpv": {
+      "label": "Look Up (FPV)",
+      "returnView": "v2",
+      "w": 675,
+      "h": 1200,
+      "variants": [
+        { "when": { "potRack": "bridge_grid", "hardware": "bronze" }, "src": "img/fpv-bridge-brass.jpg" },
+        { "when": { "potRack": "bridge_grid", "hardware": "black" }, "src": "img/fpv-bridge-black.jpg" },
+        { "when": { "potRack": "wall_pipes", "hardware": "bronze" }, "src": "img/fpv-pipes-brass.jpg" },
+        { "when": { "potRack": "wall_pipes", "hardware": "black" }, "src": "img/fpv-pipes-black.jpg" },
+        { "default": true, "src": "img/fpv-bare.jpg" }
       ]
     },
     "fridgeCoffee": {
@@ -350,6 +374,7 @@
       "viewId": "v1",
       "zooms": [
         { "label": "Zoom Sink", "viewId": "v2" },
+        { "label": "Look Up (FPV)", "insideView": "potRackFpv" },
         { "label": "Open Dishwasher", "insideView": "dw" },
         { "label": "Open Trash", "insideView": "narrow" },
         { "label": "Dish Cabinet", "insideView": "dishCab" }
@@ -375,7 +400,18 @@
             { "key": "featMat", "label": "Drying Mat", "url": "https://www.creategoodsinks.com/", "disabledWhen": { "sinkSize": "21" }, "disabledNote": "24\"/26\" only" },
             { "key": "featSoaps", "label": "2 Soap Pumps" },
             { "key": "featRinser", "label": "Glass Rinser", "url": "https://www.kraususa.com/accessories/kitchen-accessories/glass-rinser.html" },
-            { "key": "windowPlants", "label": "Window Plants" }
+            { "key": "windowPlants", "label": "Corner Plant" }
+          ]
+        },
+        {
+          "key": "potRack",
+          "label": "Pot Rack",
+          "viewOverride": "v2",
+          "type": "list",
+          "options": [
+            { "value": "none", "label": "None", "detail": "Keep corner ceiling pocket open above the window" },
+            { "value": "bridge_grid", "label": "Bridge Grid", "detail": "Seamless 45° diagonal crown bridge mirroring sink + compact 2-stem grid shelf for 5–6 pans & lids (matches Brass / Matte Black)", "url": "https://enclume.com/" },
+            { "value": "wall_pipes", "label": "Wall Pipes", "detail": "Two strictly parallel 1\" wall-to-wall pipes 2.5\" below ceiling into top plate + drop chains for 5–6 pans (matches Brass / Matte Black)", "url": "https://www.signaturehardware.com/" }
           ]
         },
         {
