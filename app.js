@@ -8,15 +8,20 @@ let wi=0,ti=0,lean=false;const seen=W.map(()=>0);
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const wall=()=>W[wi],thing=()=>wall().things[ti],tall=()=>stage.clientWidth<stage.clientHeight;
 const list=x=>Array.isArray(x)?x:[x],hit=w=>Object.entries(w||{}).every(([k,x])=>list(x).includes(k==='part'?lean?thing().key:'':v[k])); /* part: something shown open only while you look at it */
-const sub=()=>(thing().sub||[]).find(s=>hit(s.when)&&(!s.phone||tall()))||null;
+const sub=()=>(thing().sub||[]).find(s=>hit(s.when))||null;
 
 /* ---- the address remembers the picks ---- */
+/* some choices rule each other out: the one you touch wins, the other follows to what you last had there */
+const had={};
+function settle(k){for(const[a,b,ok]of S.pairs||[]){if(k!==a&&k!==b||ok[v[a]].includes(v[b]))continue;
+  const o=k===a?b:a,fits=k===a?ok[v[a]]:Object.keys(ok).filter(x=>ok[x].includes(v[b]));v[o]=(had[o]||[]).find(x=>fits.includes(x))||fits[0]}
+  for(const p of S.pairs||[])for(const x of p.slice(0,2))had[x]=[v[x],...(had[x]||[]).filter(y=>y!==v[x])]}
 const base=k=>k in S.defaults?S.defaults[k]:false;
 function read(){
   for(const[k,x]of new URLSearchParams(location.hash.slice(1))){
     if(k==='see'){const i=W.findIndex(w=>w.id===x);if(i>=0)wi=i}
     else if(k==='part'){const i=wall().things.findIndex(t=>t.key===x);if(i>=0){ti=seen[wi]=i;lean=true}}
-    else if(k in v){if(typeof base(k)==='boolean')v[k]=x==='1';else if((S.values[k]||[]).includes(x))v[k]=x}
+    else if(k in v){if(typeof base(k)==='boolean')v[k]=x==='1';else if((S.values[k]||[]).includes(x)){v[k]=x;settle(k)}}
   }}
 function write(){
   const q=new URLSearchParams();if(wi)q.set('see',wall().id);if(lean)q.set('part',thing().key);
@@ -24,7 +29,7 @@ function write(){
   const h=q.toString();history.replaceState({at:[wi,ti,lean]},'',h?'#'+h:location.pathname+location.search)}
 
 /* ---- which picture, seen from where ---- */
-function pic(){if(!lean)return wall().id;const t=thing(),s=sub();return(s&&s.pic&&s.pic[v[s.key]])||t.pic||wall().id}
+function pic(){if(!lean)return wall().id;const t=thing(),s=sub();return(s&&s.pic&&s.pic[v[s.key]])||(tall()&&t.tall)||t.pic||wall().id}
 function cam(p){
   const F=[stage.clientWidth,stage.clientHeight],r=P[p],ph=tall(),b=Math.max(F[0]/r.w,F[1]/r.h);let c,s;
   if(r.close){c=(ph&&r.phone)||r.close;s=Math.max(b,Math.min(F[0]/c[2],F[1]/c[3]))}
@@ -116,7 +121,7 @@ function ui(how){
   $$('.row,#sub').forEach(more);write();preload()}
 /* open doors and drawers close again when you move on */
 function go(w,t,l,back){if(w!==wi&&!back)history.pushState(null,'',location.href);const d=w!==wi?(w>wi?1:-1):l&&t<ti?-1:l&&t>ti?1:0;wi=w;ti=t;seen[w]=t;lean=l;v.today=false;Object.assign(v,S.rest);ui(true);show('go',d)}
-function pick(o){const t=thing();v.today=false;if(v[t.key]!==o){const s=sub(),k=s&&s.key,x=v[k];v[t.key]=o;const n=sub();Object.assign(v,S.rest,{[t.key]:o});if(k&&n&&n.key===k&&n.keep)v[k]=x}lean=true;ui();show('pick')}
+function pick(o){const t=thing();v.today=false;if(v[t.key]!==o){const s=sub(),k=s&&s.key,x=v[k];v[t.key]=o;settle(t.key);const n=sub();Object.assign(v,S.rest,{[t.key]:o});if(k&&n&&n.key===k&&n.keep)v[k]=x}lean=true;ui();show('pick')}
 for(const k of['night','messy'])$('#'+k).onclick=()=>{v.today=false;v[k]=!v[k];ui('stay');show('light')};
 /* Today: tap to switch, or press and hold to peek */
 {const td=$('#today'),flip=()=>{v.today=!v.today;ui('stay');show('pick')};let at=0;
