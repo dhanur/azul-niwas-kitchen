@@ -46,7 +46,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #d9b77a;outline-offset:2p
 @media(max-width:640px){
  :root{--pad:12px}
  #app{width:calc(100vw - 24px);min-width:0;padding-top:4px}
- #stage{aspect-ratio:var(--aspect,16/9);max-height:calc(100dvh - 372px - env(safe-area-inset-bottom));width:calc(100% + 24px);margin:0 -12px;border-radius:0}
+ #stage{aspect-ratio:var(--aspect,16/9);max-height:calc(100dvh - 296px - env(safe-area-inset-bottom));width:calc(100% + 24px);margin:0 -12px;border-radius:0}
  .top{display:block;margin:0 0 8px}.walls{gap:4px;justify-content:space-between}.walls button{font-size:clamp(11.8px,3.35vw,13px);letter-spacing:-.01em}
  .tog{gap:8px}.tog .chip{flex:1;height:30px}
  .things,.opts{justify-content:safe center;margin-inline:-12px;padding-inline:12px;scroll-padding:12px}
