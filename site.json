@@ -1,1 +1,2398 @@
-{"title":"Azul Niwas Kitchen","defaults":{"stone":"quartz","ends":"straight","metal":"brass","hood":"matte","cook":"conv","cookopen":"closed","trash":"closed","rack":"grid","look":"room","sink":"24","board":false,"mat":false,"soap":true,"rinser":true,"plant":true,"sides":"rails","dish":"drying","dw":"bosch","dwopen":"closed","nook":"doors","nookin":"closed","wall":"apothecary","door":"split","glass":"satin","lower":"keep","above":"alcove","lining":"white","coffee":"in","below":"wine"},"pairs":[["cook","nook",{"conv":["doors","garage","fluted"],"speed":["doors","garage","fluted"],"mw":["breville"],"pans":["breville"]}]],"rest":{"cookopen":"closed","trash":"closed","look":"room","dwopen":"closed","nookin":"closed","coffee":"in"},"views":[{"id":"full","name":"Full View","things":[{"key":"stone","name":"Countertop","always":true,"phone":[1825,756,1],"options":[{"v":"quartz","n":"White","d":"White quartz with soft veining"},{"v":"dark","n":"Dark","d":"The dark countertop you have now"}],"sub":[{"when":{"stone":"quartz"},"key":"ends","options":[{"v":"straight","n":"Straight Ends"},{"v":"waterfall","n":"Waterfall Ends"}]}]},{"key":"metal","name":"Hardware","always":true,"options":[{"v":"brass","n":"Brass","d":"Brushed brass pulls, faucet and rack"},{"v":"black","n":"Black","d":"Matte black pulls, faucet and rack"}]}]},{"id":"stove","name":"Stove","things":[{"key":"hood","name":"Hood","at":[1100,520,1.35],"options":[{"v":"matte","n":"Matte Black","d":"Hauslane 30 inch, matte black with a glass control panel","url":"https://hauslane.com/products/uc-ps18?variant=32279696736355"},{"v":"glass","n":"Black Glass","d":"Zephyr 30 inch, flat black glass front","url":"https://www.parkaveappliance.com/products/zep-zvte30abg"},{"v":"steel","n":"Stainless","d":"Hauslane 30 inch, the same hood in stainless","url":"https://hauslane.com/products/uc-ps18?variant=12409615450186"}]},{"key":"cook","name":"Under Cooktop","at":[1200,1130,1.35],"options":[{"v":"conv","n":"Convection","d":"Sharp 24 inch convection microwave drawer. Replaces the microwave and the Breville","url":"https://shop.sharpusa.com/24-in-built-in-smart-convection-microwave-drawer-oven-smd2499fs/"},{"v":"speed","n":"Speed Oven","d":"Bosch 30 inch speed oven. Replaces the microwave and the Breville","url":"https://www.bosch-home.com/us/en/product/cooking-baking/wall-ovens/speed-microwaves/HMC80152UC"},{"v":"mw","n":"Microwave","d":"Sharp 30 inch microwave drawer over a pan drawer. The Breville stays","url":"https://shop.sharpusa.com/30-in-1-2-cu-ft-950w-sharp-stainless-steel-microwave-drawer-smd3070as/"},{"v":"pans","n":"Pan Drawers","d":"Two deep drawers for pots and pans. The Breville stays"}],"sub":[{"key":"cookopen","keep":true,"options":[{"v":"closed","n":"Closed"},{"v":"open","n":"Open"}]}]},{"key":"trash","name":"Trash","at":[1330,1130,1.35],"options":[{"v":"closed","n":"Closed","d":"Slim pull-out beside the cooktop"},{"v":"open","n":"Open","d":"Slim pull-out beside the cooktop"}]}]},{"id":"main","name":"Main Counter","things":[{"key":"rack","name":"Pot Rack","at":[430,380,1.5],"options":[{"v":"none","n":"None"},{"v":"grid","n":"Bridge","d":"Ceiling bridge across the corner with a hanging grid rack for 5 to 6 pans. Shown 24 by 12 inches, made to size. This Enclume is 30 inches, in steel","url":"https://enclume.com/products/dr5lc"},{"v":"pipes","n":"Pipes","d":"Two 1 inch pipes, wall to wall, with 5 to 6 pans on drop chains. These are the wall flanges","url":"https://www.brassrails.com/product/angle-flange-363/"}],"sub":[{"key":"look","keep":true,"options":[{"v":"room","n":"From the Room"},{"v":"up","n":"Look Up"}],"pic":{"up":"lookup"}}]},{"key":"sink","name":"Sink","pic":"sink","options":[{"v":"21","n":"21 Inch","d":"The size you have now"},{"v":"24","n":"24 Inch","d":"Ruvati workstation, 24 by 19 inches","url":"https://www.ruvati.com/products/ruvati-24-inch-workstation-rounded-corners-undermount-ledge-kitchen-sink-with-accessories-rvh8324/"},{"v":"26","n":"26 Inch","d":"Create Good, 26 by 19.5 inches","url":"https://www.creategoodsinks.com/products/26-workstation-sink-10-depth-single-bowl-offset-drain-reversible-5ls26c-10"}],"sub":[{"when":{"sink":"21"},"multi":[{"k":"soap","n":"Soap"},{"k":"rinser","n":"Rinser"},{"k":"plant","n":"Plant"}]},{"multi":[{"k":"board","n":"Board"},{"k":"mat","n":"Mat"},{"k":"soap","n":"Soap"},{"k":"rinser","n":"Rinser"},{"k":"plant","n":"Plant"}]}]},{"key":"sides","name":"Cabinet Sides","pic":"sides","tall":"sidesP","options":[{"v":"today","n":"As Is","d":"The holders you have now"},{"v":"rails","n":"Rails","d":"Slim rails, lid brackets and a knife bar. Shown 10 inches wide, IKEA's rail needs cutting to fit","url":"https://www.ikea.com/us/en/p/hultarp-rail-polished-brass-color-50448776/"},{"v":"yamazaki","n":"Yamazaki","d":"Thin black holders. This is the Yamazaki knife bar. They do not make the lid rack, hooks or board holder for a wall, so those come from other makers","url":"https://theyamazakihome.com/products/tower-magnetic-knife-rack?variant=42498957934679"},{"v":"pegwhite","n":"White Pegs","d":"White steel pegboards. Shown 10 inches wide, IKEA's board is 14","url":"https://www.ikea.com/us/en/p/skadis-pegboard-white-50320805/"},{"v":"pegblack","n":"Black Pegs","d":"Black steel pegboards. Shown 10 inches wide, IKEA's board is 14","url":"https://www.ikea.com/us/en/p/skadis-pegboard-black-80534372/"}]},{"key":"dish","name":"Dish Cabinet","at":[714,430,1.5],"options":[{"v":"shelves","n":"Shelves","d":"Plain white shelves"},{"v":"drying","n":"Drying Rack","d":"Steel rack, drip tray and a quiet fan","url":"https://acinfinity.com/airplate-s3-quiet-cabinet-cooling-fan-6-with-speed-controller/"}]},{"key":"dw","name":"Dishwasher","at":[920,1120,1.35],"options":[{"v":"bosch","n":"One Door","d":"Bosch 800 with a third rack","url":"https://www.bosch-home.com/us/en/product/dishwashers/top-controls/SHX78CM5N"},{"v":"drawers","n":"Two Drawers","d":"Fisher & Paykel, two drawers that run on their own","url":"https://www.fisherpaykel.com/us/dishwashing/built-in/series-9-contemporary-tall-double-dishdrawer-dishwasher-dd24ddftx9-n-82343.html"}],"sub":[{"key":"dwopen","keep":true,"options":[{"v":"closed","n":"Closed"},{"v":"open","n":"Open"}]}]},{"key":"nook","name":"Oven Nook","at":[1040,500,1.5],"options":[{"v":"breville","n":"Breville","d":"Your oven on a white quartz shelf. Goes with Microwave or Pan Drawers"},{"v":"doors","n":"Doors","d":"Full height doors, more room for dishes"},{"v":"garage","n":"Garage","d":"White door that lifts and tucks away"},{"v":"fluted","n":"Fluted Garage","d":"The same lift-up door in fluted glass"}],"sub":[{"when":{"nook":["garage","fluted"]},"key":"nookin","keep":true,"options":[{"v":"closed","n":"Closed"},{"v":"charging","n":"Charging"},{"v":"puja","n":"Puja"}]}]},{"key":"wall","name":"Pantry Wall","at":[1746,800,1.35],"options":[{"v":"apothecary","n":"Apothecary","d":"Shallow white cabinet, 7 inches deep. This one comes 15 inches wide, so it takes two or a custom size","url":"https://www.wgwoodproducts.com/product/48-shaker-series-on-the-wall-cabinet-7-25-deep-inside/"},{"v":"cafe","n":"Caf\u00e9 Board","d":"Magnetic chalkboard with a 6 inch ledge. This board is the same size with a fancier gold frame","url":"https://kateandlaurel.com/products/leanna-framed-chalkboard?variant=43700179697731"},{"v":"oak","n":"Oak","d":"Oak peg rail with a fold-down shelf. This is the shelf, 30 inches in white oak","url":"https://hammerandnailstudios.com/products/fold-down-wall-mount-floating-desk"},{"v":"herbs","n":"Herbs","d":"Three tiers of herbs with a grow light. This is a similar brass rail, the pots are separate","url":"https://curatedhomedecor.com/products/brass-hanging-pot-rail-w-hooks?variant=50039126261974"}]},{"key":"door","name":"Pantry Door","at":[2060,800,1.35],"options":[{"v":"glass","n":"Glass","d":"One glass door that swings in, shown in fluted glass","url":"https://www.doortodoorco.com/products/single-lite-frosted-french-door-primed?variant=12599590420564"},{"v":"split","n":"Split","d":"Two 14 inch doors, half the swing. This is the style, 14 inches is a custom order","url":"https://www.doortodoorco.com/products/single-panel-shaker-style-door-primed"},{"v":"bifold","n":"Bifold","d":"Solid door, 28 by 80 inches, that folds flat","url":"https://www.doortodoorco.com/products/single-panel-shaker-style-bifold-door-primed?variant=42441512485034"}]}]},{"id":"side","name":"Side Counter","things":[{"key":"glass","name":"Glass","at":[1554,500,1.35],"options":[{"v":"satin","n":"Satin","d":"Frosted flutes, hides the most","url":"https://www.bendheimcabinetglass.com/product-detail.cfm/Bendheim-Cabinet-Glass/European-Etched-Fluted/product_id/263"},{"v":"narrow","n":"Narrow Reed","d":"Clear glass, fine 1/8 inch lines","url":"https://www.bendheimcabinetglass.com/product-detail.cfm/Bendheim-Cabinet-Glass/European-Clear-Flutini/product_id/267"},{"v":"wide","n":"Wide Reed","d":"Clear glass, bold 3/4 inch waves","url":"https://www.bendheimcabinetglass.com/product-detail.cfm/Bendheim-Cabinet-Glass/European-Wide-Fluted/product_id/274"}]},{"key":"lower","name":"Lower Cabinets","at":[1554,1140,1.35],"options":[{"v":"keep","n":"Keep","d":"The cabinets you have now"},{"v":"wine","n":"Wine Fridge","d":"Summit, 18 bottles, 15 inches wide","url":"https://www.pcrichard.com/summit-15-in-18-bottle-single-zone-built-in-wine-cellar-stainless-steel/ASDW1522.html"}]}]},{"id":"fridge","name":"Fridge Wall","things":[{"key":"door","name":"Pantry Door","at":[500,900,1.3],"options":[{"v":"glass","n":"Glass","d":"One glass door that swings in, shown in fluted glass","url":"https://www.doortodoorco.com/products/single-lite-frosted-french-door-primed?variant=12599590420564"},{"v":"split","n":"Split","d":"Two 14 inch doors, half the swing. This is the style, 14 inches is a custom order","url":"https://www.doortodoorco.com/products/single-panel-shaker-style-door-primed"},{"v":"bifold","n":"Bifold","d":"Solid door, 28 by 80 inches, that folds flat","url":"https://www.doortodoorco.com/products/single-panel-shaker-style-bifold-door-primed?variant=42441512485034"}]},{"key":"above","name":"Above Coffee","at":[1460,580,1.9],"options":[{"v":"alcove","n":"Alcove","d":"One tall lit alcove"},{"v":"shelves","n":"Shelves","d":"Two open shelves for cups"},{"v":"door","n":"Door","d":"White door, no dust"},{"v":"fluted","n":"Fluted Door","d":"Fluted glass door, hides most of it"}]},{"key":"lining","name":"Coffee Nook","at":[1460,770,1.9],"options":[{"v":"white","n":"White","d":"Matches the cabinets"},{"v":"charcoal","n":"Charcoal","d":"Echoes the dark tile"}],"sub":[{"key":"coffee","keep":true,"options":[{"v":"in","n":"Tucked In"},{"v":"out","n":"Pulled Out"}]}]},{"key":"below","name":"Below Coffee","at":[1460,960,1.9],"options":[{"v":"wine","n":"Wine Fridge","d":"Kalamera, 18 bottles, 12 inches wide","url":"https://shopify.kalamera.com/products/kalamera-12-wine-refrigerator-18-bottle-built-in-or-freestanding-with-stainless-steel-double-layer-tempered-glass-door-and-temperature-memory-function"},{"v":"drawers2","n":"2 Drawers","d":"Two deep drawers"},{"v":"drawers3","n":"3 Drawers","d":"Knock box, mugs, then one deep drawer"},{"v":"basket","n":"Basket","d":"One drawer over an open basket"}]}]}],"values":{"stone":["quartz","dark"],"ends":["straight","waterfall"],"metal":["brass","black"],"hood":["matte","glass","steel"],"cook":["conv","speed","mw","pans"],"cookopen":["closed","open"],"trash":["closed","open"],"rack":["none","grid","pipes"],"look":["room","up"],"sink":["21","24","26"],"sides":["today","rails","yamazaki","pegwhite","pegblack"],"dish":["shelves","drying"],"dw":["bosch","drawers"],"dwopen":["closed","open"],"nook":["breville","doors","garage","fluted"],"nookin":["closed","charging","puja"],"wall":["apothecary","cafe","oak","herbs"],"door":["glass","split","bifold"],"glass":["satin","narrow","wide"],"lower":["keep","wine"],"above":["alcove","shelves","door","fluted"],"lining":["white","charcoal"],"coffee":["in","out"],"below":["wine","drawers2","drawers3","basket"]},"pics":{"full":{"w":2688,"h":1512,"layers":[{"when":{},"src":"full/{light}/base_{stone}"},{"when":{"metal":"black"},"src":"full/{light}/metal_{stone}"},{"when":{},"src":"full/{light}/bar_{stone}"},{"when":{"messy":true},"src":"full/{light}/beads"},{"when":{"lower":"wine"},"src":"full/{light}/winebar_{stone}_{metal}"},{"when":{"ends":"waterfall","stone":"quartz"},"src":"full/{light}/fall_{metal}"},{"when":{"cook":"speed"},"src":"full/{light}/speed_{metal}"},{"when":{"cook":"mw"},"src":"full/{light}/mw_{metal}"},{"when":{"cook":"pans"},"src":"full/{light}/pans_{metal}"},{"when":{"hood":"glass"},"src":"full/{light}/hoodglass"},{"when":{"hood":"steel"},"src":"full/{light}/hoodsteel"},{"when":{"dw":"drawers"},"src":"full/{light}/dwdrawers"},{"when":{"nook":"doors"},"src":"full/{light}/nookdoors_{metal}"},{"when":{"nook":"garage","nookin":"closed"},"src":"full/{light}/nookgarage_{metal}"},{"when":{"nook":"fluted","nookin":"closed"},"src":"full/{light}/nookfluted_{metal}"},{"when":{"nook":["garage","fluted"],"nookin":"charging"},"src":"full/{light}/charging_{metal}"},{"when":{"nook":["garage","fluted"],"nookin":"puja"},"src":"full/{light}/puja_{metal}"},{"when":{"wall":"apothecary"},"src":"full/{light}/wallapothecary"},{"when":{"wall":"cafe"},"src":"full/{light}/wallcafe_{metal}"},{"when":{"wall":"oak"},"src":"full/{light}/walloak"},{"when":{"wall":"herbs"},"src":"full/{light}/wallherbs_{metal}"},{"when":{"rack":"grid","metal":"brass"},"src":"full/{light}/grid"},{"when":{"rack":"grid","metal":"black"},"src":"full/{light}/gridblk"},{"when":{"rack":"pipes","metal":"brass"},"src":"full/{light}/pipes"},{"when":{"rack":"pipes","metal":"black"},"src":"full/{light}/pipesblk"},{"when":{"sink":"24"},"src":"full/{light}/sink24_{stone}_{metal}"},{"when":{"sink":"26"},"src":"full/{light}/sink26_{stone}_{metal}"},{"when":{"plant":true},"src":"full/{light}/plant_{stone}_{metal}"},{"when":{"soap":true},"src":"full/{light}/soap_{stone}_{metal}"},{"when":{"rinser":true},"src":"full/{light}/rinser_{stone}_{metal}"},{"when":{"messy":true},"src":"full/{light}/messy_{stone}_{metal}"},{"when":{"messy":true,"ends":"waterfall","stone":"quartz"},"src":"full/{light}/messyfall"}],"today":"full/today"},"stove":{"w":2688,"h":1512,"layers":[{"when":{},"src":"stove/{light}/base_{stone}"},{"when":{"metal":"black"},"src":"stove/{light}/metal_{stone}"},{"when":{},"src":"stove/{light}/bar_{stone}"},{"when":{"messy":true},"src":"stove/{light}/beads"},{"when":{"lower":"wine"},"src":"stove/{light}/winebar_{stone}_{metal}"},{"when":{"ends":"waterfall","stone":"quartz"},"src":"stove/{light}/fall"},{"when":{"cook":"speed","cookopen":"closed"},"src":"stove/{light}/speed_{metal}"},{"when":{"cook":"mw","cookopen":"closed"},"src":"stove/{light}/mw_{metal}"},{"when":{"cook":"pans","cookopen":"closed"},"src":"stove/{light}/pans_{metal}"},{"when":{"cook":"conv","cookopen":"open"},"src":"stove/{light}/openconv_{metal}"},{"when":{"cook":"speed","cookopen":"open"},"src":"stove/{light}/openspeed_{metal}"},{"when":{"cook":"mw","cookopen":"open"},"src":"stove/{light}/openmw_{metal}"},{"when":{"cook":"pans","cookopen":"open"},"src":"stove/{light}/openpans_{metal}"},{"when":{"trash":"open"},"src":"stove/{light}/trashopen_{metal}"},{"when":{"hood":"glass"},"src":"stove/{light}/hoodglass"},{"when":{"hood":"steel"},"src":"stove/{light}/hoodsteel"},{"when":{"dw":"drawers"},"src":"stove/{light}/dwdrawers"},{"when":{"nook":"doors"},"src":"stove/{light}/nookdoors"},{"when":{"nook":"garage","nookin":"closed"},"src":"stove/{light}/nookgarage"},{"when":{"nook":"fluted","nookin":"closed"},"src":"stove/{light}/nookfluted"},{"when":{"nook":["garage","fluted"],"nookin":"charging"},"src":"stove/{light}/charging"},{"when":{"nook":["garage","fluted"],"nookin":"puja"},"src":"stove/{light}/puja"},{"when":{"rack":"grid","metal":"brass"},"src":"stove/{light}/grid"},{"when":{"rack":"grid","metal":"black"},"src":"stove/{light}/gridblk"},{"when":{"rack":"pipes","metal":"brass"},"src":"stove/{light}/pipes"},{"when":{"rack":"pipes","metal":"black"},"src":"stove/{light}/pipesblk"},{"when":{"sink":"24"},"src":"stove/{light}/sink24_{stone}_{metal}"},{"when":{"sink":"26"},"src":"stove/{light}/sink26_{stone}_{metal}"},{"when":{"plant":true},"src":"stove/{light}/plant_{stone}"},{"when":{"soap":true,"metal":"brass"},"src":"stove/{light}/soap_{stone}"},{"when":{"soap":true,"metal":"black"},"src":"stove/{light}/soapblk_{stone}"},{"when":{"rinser":true},"src":"stove/{light}/rinser_{stone}_{metal}"},{"when":{"messy":true},"src":"stove/{light}/messy_{stone}_{metal}"}],"today":"stove/today"},"main":{"w":2688,"h":1512,"layers":[{"when":{},"src":"main/{light}/base_{stone}"},{"when":{"metal":"black"},"src":"main/{light}/metal_{stone}"},{"when":{"cook":"speed"},"src":"main/{light}/speed"},{"when":{"cook":"mw"},"src":"main/{light}/mw_{metal}"},{"when":{"cook":"pans"},"src":"main/{light}/pans_{metal}"},{"when":{"hood":"glass"},"src":"main/{light}/hoodglass"},{"when":{"hood":"steel"},"src":"main/{light}/hoodsteel"},{"when":{"nook":"doors"},"src":"main/{light}/nookdoors_{metal}"},{"when":{"nook":"garage","nookin":"closed"},"src":"main/{light}/nookgarage_{metal}"},{"when":{"nook":"fluted","nookin":"closed"},"src":"main/{light}/nookfluted_{metal}"},{"when":{"nook":["garage","fluted"],"nookin":"charging"},"src":"main/{light}/charging_{metal}"},{"when":{"nook":["garage","fluted"],"nookin":"puja"},"src":"main/{light}/puja_{metal}"},{"when":{"dw":"drawers","dwopen":"closed"},"src":"main/{light}/dwdrawers_{metal}"},{"when":{"dw":"bosch","dwopen":"open"},"src":"main/{light}/dwopen"},{"when":{"dw":"drawers","dwopen":"open"},"src":"main/{light}/dwdrawersopen_{metal}"},{"when":{"door":"glass"},"src":"main/{light}/doorglass_{metal}"},{"when":{"door":"bifold"},"src":"main/{light}/doorbifold_{metal}"},{"when":{"wall":"apothecary"},"src":"main/{light}/wallapothecary_{metal}"},{"when":{"wall":"cafe"},"src":"main/{light}/wallcafe_{metal}"},{"when":{"wall":"oak"},"src":"main/{light}/walloak"},{"when":{"wall":"herbs"},"src":"main/{light}/wallherbs_{metal}"},{"when":{"ends":"waterfall","stone":"quartz"},"src":"main/{light}/fall"},{"when":{"rack":"grid","metal":"brass"},"src":"main/{light}/grid"},{"when":{"rack":"grid","metal":"black"},"src":"main/{light}/gridblk"},{"when":{"rack":"pipes","metal":"brass"},"src":"main/{light}/pipes"},{"when":{"rack":"pipes","metal":"black"},"src":"main/{light}/pipesblk"},{"when":{"part":"dish","dish":"shelves"},"src":"main/{light}/dishshelves_{metal}"},{"when":{"part":"dish","dish":"drying"},"src":"main/{light}/dishdrying_{metal}"},{"when":{"sink":"24"},"src":"main/{light}/sink24_{stone}_{metal}"},{"when":{"sink":"26"},"src":"main/{light}/sink26_{stone}_{metal}"},{"when":{"plant":true},"src":"main/{light}/plant_{stone}"},{"when":{"soap":true,"metal":"brass"},"src":"main/{light}/soap_{stone}"},{"when":{"soap":true,"metal":"black"},"src":"main/{light}/soapblk_{stone}"},{"when":{"rinser":true},"src":"main/{light}/rinser_{stone}_{metal}"},{"when":{"messy":true},"src":"main/{light}/fridgemess"},{"when":{"messy":true},"src":"main/{light}/messy_{stone}"},{"when":{"messy":true,"ends":"waterfall","stone":"quartz"},"src":"main/{light}/messyfall"}],"today":"main/today"},"side":{"w":2688,"h":1512,"layers":[{"when":{},"src":"side/{light}/base_{stone}"},{"when":{"metal":"black"},"src":"side/{light}/metal_{stone}"},{"when":{"messy":true},"src":"side/{light}/beads"},{"when":{"glass":"narrow"},"src":"side/{light}/narrow_{metal}"},{"when":{"glass":"wide"},"src":"side/{light}/wide_{metal}"},{"when":{"lower":"wine"},"src":"side/{light}/wine_{metal}"},{"when":{"ends":"waterfall","stone":"quartz"},"src":"side/{light}/fall"},{"when":{"messy":true},"src":"side/{light}/messy_{stone}"},{"when":{"messy":true,"ends":"waterfall","stone":"quartz"},"src":"side/{light}/messyfall"}],"today":"side/today"},"fridge":{"w":2688,"h":1512,"layers":[{"when":{},"src":"fridge/{light}/base_{stone}"},{"when":{"metal":"black"},"src":"fridge/{light}/metal_{stone}"},{"when":{"door":"glass"},"src":"fridge/{light}/doorglass_{metal}"},{"when":{"door":"bifold"},"src":"fridge/{light}/doorbifold_{metal}"},{"when":{"ends":"waterfall","stone":"quartz"},"src":"fridge/{light}/fall_{metal}"},{"when":{"lining":"charcoal"},"src":"fridge/{light}/midcharcoal"},{"when":{"above":"shelves","lining":"white"},"src":"fridge/{light}/shelves"},{"when":{"above":"alcove","lining":"charcoal"},"src":"fridge/{light}/topcharcoal"},{"when":{"above":"shelves","lining":"charcoal"},"src":"fridge/{light}/shelvescharcoal"},{"when":{"above":"door"},"src":"fridge/{light}/topdoor_{metal}"},{"when":{"above":"fluted"},"src":"fridge/{light}/topfluted_{metal}"},{"when":{"below":"drawers2"},"src":"fridge/{light}/drawers2_{metal}"},{"when":{"below":"drawers3"},"src":"fridge/{light}/drawers3_{metal}"},{"when":{"below":"basket"},"src":"fridge/{light}/basket_{metal}"},{"when":{"coffee":"out"},"src":"fridge/{light}/outshade"},{"when":{"coffee":"out","lining":"white"},"src":"fridge/{light}/out"},{"when":{"coffee":"out","lining":"charcoal"},"src":"fridge/{light}/outcharcoal"},{"when":{"wall":"apothecary"},"src":"fridge/{light}/wallapothecary_{metal}"},{"when":{"wall":"cafe"},"src":"fridge/{light}/wallcafe_{metal}"},{"when":{"wall":"oak"},"src":"fridge/{light}/walloak"},{"when":{"wall":"herbs"},"src":"fridge/{light}/wallherbs_{metal}"},{"when":{"glass":"narrow"},"src":"fridge/{light}/glassnarrow"},{"when":{"glass":"wide"},"src":"fridge/{light}/glasswide"},{"when":{"messy":true},"src":"fridge/{light}/fridgemess"},{"when":{"messy":true},"src":"fridge/{light}/messy_{stone}"},{"when":{"messy":true,"ends":"waterfall","stone":"quartz"},"src":"fridge/{light}/messyfall"}],"today":"fridge/today"},"sink":{"w":1152,"h":864,"layers":[{"when":{},"src":"sink/{light}/base_{stone}"},{"when":{"metal":"black"},"src":"sink/{light}/metal_{stone}"},{"when":{"dw":"drawers"},"src":"sink/{light}/dwdrawers_{stone}_{metal}"},{"when":{"sink":"24"},"src":"sink/{light}/sink24_{stone}_{metal}"},{"when":{"sink":"26"},"src":"sink/{light}/sink26_{stone}_{metal}"},{"when":{"plant":true},"src":"sink/{light}/plant_{stone}"},{"when":{"soap":true,"metal":"brass"},"src":"sink/{light}/soap_{stone}"},{"when":{"soap":true,"metal":"black"},"src":"sink/{light}/soapblk_{stone}"},{"when":{"rinser":true},"src":"sink/{light}/rinser_{stone}_{metal}"},{"when":{"messy":true},"src":"sink/{light}/messy_{stone}"},{"when":{"mat":true,"sink":"24"},"src":"sink/{light}/mat24_{stone}_{metal}"},{"when":{"board":true,"sink":"24"},"src":"sink/{light}/board24_{stone}"},{"when":{"mat":true,"sink":"26"},"src":"sink/{light}/mat26_{stone}_{metal}"},{"when":{"board":true,"sink":"26"},"src":"sink/{light}/board26_{stone}"}],"today":"sink/today"},"lookup":{"w":1728,"h":1152,"close":[864,576,1728,1152],"phone":[864,576,864,1152],"layers":[{"when":{},"src":"lookup/{light}/base"},{"when":{"rack":"grid","metal":"brass"},"src":"lookup/{light}/grid"},{"when":{"rack":"grid","metal":"black"},"src":"lookup/{light}/gridblk"},{"when":{"rack":"pipes","metal":"brass"},"src":"lookup/{light}/pipes"},{"when":{"rack":"pipes","metal":"black"},"src":"lookup/{light}/pipesblk"}]},"sides":{"w":1752,"h":1152,"close":[876,600,1752,1152],"layers":[{"when":{},"src":"sides/{light}/base"},{"when":{"sides":"today"},"src":"sides/{light}/today"},{"when":{"sides":"rails","metal":"brass"},"src":"sides/{light}/rails"},{"when":{"sides":"rails","metal":"black"},"src":"sides/{light}/railsblk"},{"when":{"sides":"yamazaki"},"src":"sides/{light}/yamazaki"},{"when":{"sides":"pegwhite"},"src":"sides/{light}/pegwhite"},{"when":{"sides":"pegblack"},"src":"sides/{light}/pegblack"},{"when":{"metal":"black"},"src":"sides/{light}/hw"}],"today":"sides/today"},"sidesP":{"w":896,"h":1152,"close":[448,600,896,1152],"layers":[{"when":{},"src":"sidesP/{light}/base"},{"when":{"sides":"today"},"src":"sidesP/{light}/today"},{"when":{"sides":"rails","metal":"brass"},"src":"sidesP/{light}/rails"},{"when":{"sides":"rails","metal":"black"},"src":"sidesP/{light}/railsblk"},{"when":{"sides":"yamazaki"},"src":"sidesP/{light}/yamazaki"},{"when":{"sides":"pegwhite"},"src":"sidesP/{light}/pegwhite"},{"when":{"sides":"pegblack"},"src":"sidesP/{light}/pegblack"}],"today":"sidesP/today"}},"files":{"full/today":[0,0,2688,1512,"1d7ada"],"full/night/base_quartz":[0,0,2688,1512,"e9ed77"],"full/day/base_quartz":[0,0,2688,1512,"01ebe3"],"full/day/metal_quartz":[618,498,1598,852,"daae46"],"full/night/base_dark":[0,0,2688,1512,"7074f2"],"full/day/base_dark":[0,0,2688,1512,"35ad23"],"full/night/metal_quartz":[596,476,1644,896,"bb4847"],"full/day/metal_dark":[618,498,1598,852,"4b707c"],"full/night/metal_dark":[596,476,1644,896,"af6647"],"full/day/bar_quartz":[576,850,120,78,"affc6a"],"full/night/bar_quartz":[576,850,120,78,"cda2d2"],"full/day/bar_dark":[576,850,120,78,"affc6a"],"full/night/bar_dark":[576,850,120,78,"c5e733"],"full/day/beads":[652,688,54,190,"05e613"],"full/night/beads":[652,688,54,190,"0c44f0"],"full/day/winebar_quartz_brass":[684,974,38,194,"004056"],"full/night/winebar_quartz_brass":[684,974,38,194,"5e66fb"],"full/day/winebar_quartz_black":[684,974,38,194,"6aff57"],"full/night/winebar_quartz_black":[684,974,38,194,"9fb8a4"],"full/night/winebar_dark_brass":[684,974,38,194,"a87f41"],"full/day/winebar_dark_brass":[684,974,38,194,"004056"],"full/night/winebar_dark_black":[684,974,38,194,"479c65"],"full/day/winebar_dark_black":[684,974,38,194,"e4f4f3"],"full/day/fall_brass":[190,872,2280,640,"a7ec49"],"full/day/fall_black":[190,872,2280,640,"df1c88"],"full/night/fall_black":[190,872,2280,640,"5550ee"],"full/night/fall_brass":[190,872,2280,640,"d1ba3f"],"full/day/speed_brass":[1180,896,256,300,"17d8a9"],"full/night/speed_brass":[1180,896,256,300,"ad47a4"],"full/night/speed_black":[1180,896,256,300,"892e8b"],"full/day/speed_black":[1180,896,256,300,"d62d83"],"full/day/mw_brass":[1180,896,254,298,"787ddf"],"full/day/mw_black":[1180,896,254,298,"3f4252"],"full/night/mw_brass":[1180,896,254,298,"6cb8bf"],"full/night/mw_black":[1180,896,254,298,"305c65"],"full/day/pans_brass":[1180,896,254,300,"5f5bfa"],"full/night/pans_brass":[1180,896,254,300,"f48285"],"full/night/pans_black":[1180,896,254,300,"933b28"],"full/day/pans_black":[1180,896,254,300,"67d880"],"full/day/hoodglass":[1108,560,314,80,"bc6d3d"],"full/night/hoodglass":[1108,560,314,80,"ee6fad"],"full/day/hoodsteel":[1110,564,340,76,"aeafad"],"full/night/hoodsteel":[1110,564,340,76,"a9e242"],"full/day/dwdrawers":[1646,904,192,322,"f2fb6a"],"full/night/dwdrawers":[1646,904,192,322,"ea765d"],"full/night/nookdoors_brass":[1760,310,292,440,"260bbd"],"full/day/nookdoors_brass":[1760,310,292,440,"711563"],"full/day/nookdoors_black":[1760,310,292,440,"f4522b"],"full/night/nookdoors_black":[1760,310,292,440,"bde1e4"],"full/night/nookgarage_brass":[1760,552,276,200,"d274c3"],"full/day/nookgarage_brass":[1760,552,276,200,"66abf4"],"full/day/nookgarage_black":[1760,552,276,200,"a34d32"],"full/night/nookgarage_black":[1760,552,276,200,"2e1eee"],"full/day/nookfluted_brass":[1760,552,276,200,"b2631f"],"full/night/nookfluted_brass":[1760,552,276,200,"c937db"],"full/day/nookfluted_black":[1760,552,276,200,"4c1566"],"full/night/nookfluted_black":[1760,552,276,200,"b8489d"],"full/day/charging_brass":[1760,552,276,200,"bbc35e"],"full/night/charging_brass":[1760,552,276,200,"04a5c5"],"full/day/charging_black":[1760,552,276,200,"4e21ac"],"full/night/charging_black":[1760,552,276,200,"161d79"],"full/day/puja_brass":[1760,552,276,200,"b8629f"],"full/night/puja_brass":[1760,552,276,200,"9d13d6"],"full/day/puja_black":[1760,552,276,200,"677ab2"],"full/night/puja_black":[1760,552,276,200,"e65710"],"full/day/wallapothecary":[2486,346,202,726,"f79312"],"full/night/wallapothecary":[2486,346,202,726,"862386"],"full/day/wallcafe_brass":[2486,332,202,1160,"ea8b83"],"full/night/wallcafe_brass":[2486,332,202,1160,"a35cad"],"full/day/wallcafe_black":[2486,332,202,1160,"56bc30"],"full/day/walloak":[2506,400,182,1080,"f6b319"],"full/night/walloak":[2506,400,182,1080,"ee5d54"],"full/day/wallherbs_brass":[2472,310,216,1130,"8dabde"],"full/night/wallherbs_brass":[2472,310,216,1130,"f4b1af"],"full/day/wallherbs_black":[2472,310,216,1130,"b8e785"],"full/night/wallherbs_black":[2472,310,216,1130,"2a2d90"],"full/day/grid":[1448,322,182,318,"4e1858"],"full/night/grid":[1448,322,182,318,"143cab"],"full/day/gridblk":[1448,322,182,318,"06b7f9"],"full/night/wallcafe_black":[2486,332,202,1160,"5e2792"],"full/night/gridblk":[1448,322,182,318,"b8c00e"],"full/day/pipes":[1438,358,192,284,"aecf47"],"full/night/pipes":[1438,358,192,284,"5e2d9c"],"full/day/pipesblk":[1438,360,192,282,"2eef01"],"full/night/pipesblk":[1438,360,192,282,"19964f"],"full/day/sink24_quartz_brass":[1468,832,212,58,"8469f3"],"full/night/sink24_quartz_brass":[1468,832,212,58,"43e7e0"],"full/day/sink24_quartz_black":[1468,832,212,58,"a30754"],"full/night/sink24_quartz_black":[1468,832,212,58,"8d1e65"],"full/day/sink24_dark_brass":[1466,834,212,56,"bf20a1"],"full/night/sink24_dark_brass":[1466,834,212,56,"b61b58"],"full/day/sink24_dark_black":[1466,834,212,56,"e9cdc7"],"full/night/sink24_dark_black":[1466,834,212,56,"fc0250"],"full/day/sink26_quartz_brass":[1460,832,226,60,"48e9d5"],"full/day/sink26_quartz_black":[1460,832,226,60,"ea3d52"],"full/night/sink26_quartz_brass":[1460,832,226,60,"75cd0a"],"full/night/sink26_quartz_black":[1460,832,226,60,"d32d7a"],"full/day/sink26_dark_brass":[1458,834,228,58,"735719"],"full/night/sink26_dark_brass":[1458,834,228,58,"3600e8"],"full/day/sink26_dark_black":[1458,834,228,58,"e15bc4"],"full/night/sink26_dark_black":[1458,834,228,58,"22f092"],"full/day/plant_quartz_brass":[1492,682,140,164,"08f3f6"],"full/day/plant_quartz_black":[1492,682,140,164,"493a3a"],"full/night/plant_quartz_brass":[1492,682,140,164,"b58024"],"full/night/plant_quartz_black":[1492,682,140,164,"fc796c"],"full/day/plant_dark_brass":[1492,682,140,164,"8c2dea"],"full/day/plant_dark_black":[1492,682,140,164,"b89da6"],"full/night/plant_dark_brass":[1492,682,140,164,"70b4d7"],"full/night/plant_dark_black":[1492,682,140,164,"ce8163"],"full/day/soap_quartz_brass":[1526,816,40,36,"024978"],"full/night/soap_quartz_brass":[1526,816,40,36,"703693"],"full/day/soap_quartz_black":[1526,816,40,36,"26e853"],"full/night/soap_quartz_black":[1526,816,40,36,"a19f1c"],"full/day/soap_dark_brass":[1526,816,38,38,"883768"],"full/day/soap_dark_black":[1526,816,38,38,"3b3d0a"],"full/night/soap_dark_black":[1526,816,38,38,"cc0a30"],"full/night/soap_dark_brass":[1526,816,38,38,"9cbe90"],"full/day/rinser_quartz_brass":[1602,832,32,18,"01bc94"],"full/night/rinser_quartz_brass":[1602,832,32,18,"ef6fad"],"full/night/rinser_quartz_black":[1602,832,32,18,"eaea76"],"full/day/rinser_quartz_black":[1602,832,32,18,"09374f"],"full/day/rinser_dark_brass":[1602,832,32,18,"0fd311"],"full/night/rinser_dark_brass":[1602,832,32,18,"0f9672"],"full/day/rinser_dark_black":[1602,832,32,18,"c1f815"],"full/night/rinser_dark_black":[1602,832,32,18,"e116a1"],"full/day/messy_quartz_brass":[164,702,2504,810,"e755f8"],"full/day/messy_quartz_black":[164,702,2504,810,"665932"],"full/night/messy_quartz_brass":[164,702,2504,810,"a254d2"],"full/night/messy_quartz_black":[164,702,2504,810,"fdc1ec"],"full/day/messy_dark_brass":[164,702,2504,810,"ab02d8"],"full/night/messy_dark_brass":[164,702,2504,810,"79ecc0"],"full/night/messy_dark_black":[164,702,2504,810,"41da03"],"full/day/messy_dark_black":[164,702,2504,810,"e81536"],"full/night/messyfall":[2278,1056,142,324,"b9eaa5"],"full/day/messyfall":[2278,1056,142,324,"cb4ca0"],"stove/today":[0,0,2688,1512,"e6ae24"],"stove/night/base_quartz":[0,0,2688,1512,"c5a8b9"],"stove/day/base_quartz":[0,0,2688,1512,"b350de"],"stove/day/metal_quartz":[370,274,1906,1186,"60bec5"],"stove/night/metal_quartz":[348,250,1946,1232,"998613"],"stove/night/base_dark":[0,0,2688,1512,"ca5759"],"stove/day/base_dark":[0,0,2688,1512,"a746ff"],"stove/day/metal_dark":[370,274,1904,1186,"d986d3"],"stove/night/metal_dark":[348,250,1948,1232,"2982c4"],"stove/day/bar_quartz":[316,768,126,96,"47be2b"],"stove/day/bar_dark":[316,768,126,96,"47be2b"],"stove/night/bar_quartz":[316,768,126,96,"4c53e8"],"stove/night/bar_dark":[316,768,126,96,"c40cf5"],"stove/day/beads":[408,560,50,248,"0ac25a"],"stove/night/beads":[408,560,50,248,"47c048"],"stove/day/winebar_quartz_brass":[420,948,32,258,"cc7245"],"stove/night/winebar_quartz_brass":[420,948,32,258,"1219b0"],"stove/day/winebar_quartz_black":[420,948,32,258,"9b4cdc"],"stove/night/winebar_quartz_black":[420,948,32,258,"ebc829"],"stove/night/winebar_dark_brass":[420,948,32,258,"b0d90c"],"stove/day/winebar_dark_brass":[420,948,32,258,"cc7245"],"stove/night/winebar_dark_black":[420,948,32,258,"65442f"],"stove/day/winebar_dark_black":[420,948,32,258,"e5c9ce"],"stove/day/fall":[1002,860,146,612,"3ac933"],"stove/night/fall":[1002,860,146,612,"92cb1c"],"stove/night/speed_brass":[1122,964,504,466,"c27f51"],"stove/day/speed_brass":[1122,964,504,466,"e0ee26"],"stove/night/speed_black":[1122,964,504,466,"02f061"],"stove/day/speed_black":[1122,964,504,466,"421083"],"stove/day/mw_brass":[1120,964,506,466,"128866"],"stove/night/mw_brass":[1120,964,506,466,"b100f9"],"stove/night/mw_black":[1120,964,506,466,"4becb1"],"stove/day/mw_black":[1120,964,506,466,"724a5a"],"stove/night/pans_brass":[1120,964,506,466,"9599e4"],"stove/day/pans_brass":[1120,964,506,466,"1f544d"],"stove/day/pans_black":[1120,964,506,466,"b1dfd1"],"stove/night/pans_black":[1120,964,506,466,"1e05cd"],"stove/day/openconv_brass":[1120,964,586,544,"5cc66c"],"stove/night/openconv_brass":[1120,964,586,544,"a7cbc6"],"stove/day/openconv_black":[1120,964,586,544,"c6e613"],"stove/night/openconv_black":[1120,964,586,544,"9bd459"],"stove/day/openspeed_brass":[1102,964,632,548,"838db2"],"stove/night/openspeed_brass":[1102,964,632,548,"04c4fb"],"stove/night/openspeed_black":[1102,964,632,548,"6299c9"],"stove/day/openspeed_black":[1102,964,632,548,"ef846e"],"stove/day/openmw_brass":[1116,964,654,502,"697f75"],"stove/day/openmw_black":[1116,964,654,502,"697f75"],"stove/night/openmw_brass":[1116,964,654,502,"e5ec12"],"stove/night/openmw_black":[1116,964,654,502,"e5ec12"],"stove/day/openpans_brass":[1120,964,680,540,"4c4bf3"],"stove/night/openpans_brass":[1120,964,680,540,"b50362"],"stove/day/openpans_black":[1120,964,680,540,"7c8b8a"],"stove/night/openpans_black":[1120,964,680,540,"1f942a"],"stove/day/trashopen_brass":[1600,964,442,548,"f2f757"],"stove/night/trashopen_brass":[1600,964,442,548,"0d1d9d"],"stove/night/trashopen_black":[1600,964,442,548,"679223"],"stove/day/trashopen_black":[1600,964,442,548,"657252"],"stove/day/hoodglass":[1006,368,578,124,"4d7f4e"],"stove/night/hoodglass":[1006,368,578,124,"6300c7"],"stove/day/hoodsteel":[1010,374,638,116,"79b138"],"stove/night/hoodsteel":[1010,374,638,116,"de874b"],"stove/day/nookdoors":[2450,0,238,696,"e7c715"],"stove/night/nookdoors":[2450,0,238,696,"93291d"],"stove/day/nookgarage":[2450,322,238,380,"a50724"],"stove/night/nookgarage":[2450,322,238,380,"d4ba0c"],"stove/day/nookfluted":[2450,322,238,380,"b1f74f"],"stove/night/nookfluted":[2450,322,238,380,"0db6b7"],"stove/day/charging":[2450,324,238,378,"36275e"],"stove/night/charging":[2450,324,238,378,"c2f15b"],"stove/day/dwdrawers":[2140,1038,548,474,"860f04"],"stove/day/puja":[2450,322,238,380,"2191a1"],"stove/night/puja":[2450,322,238,380,"8b1c16"],"stove/day/grid":[1548,0,510,482,"d45d37"],"stove/night/dwdrawers":[2140,1038,548,474,"be726e"],"stove/night/grid":[1548,0,510,482,"fcd4b8"],"stove/day/gridblk":[1548,0,510,482,"fbd924"],"stove/night/gridblk":[1548,0,510,482,"685edf"],"stove/day/pipes":[1618,0,438,482,"bea889"],"stove/night/pipes":[1618,0,438,482,"ba2bc2"],"stove/day/pipesblk":[1618,0,438,482,"5297e1"],"stove/night/pipesblk":[1618,0,438,482,"33c723"],"stove/day/sink24_quartz_brass":[1700,858,560,160,"0c335e"],"stove/night/sink24_quartz_brass":[1700,858,560,160,"ec8535"],"stove/day/sink24_quartz_black":[1700,858,560,160,"adde4b"],"stove/night/sink24_quartz_black":[1700,858,560,160,"cdabde"],"stove/day/sink24_dark_brass":[1698,860,560,158,"07c508"],"stove/night/sink24_dark_brass":[1698,860,560,158,"e42c1b"],"stove/day/sink24_dark_black":[1698,860,560,158,"4c230c"],"stove/night/sink24_dark_black":[1698,860,560,158,"f97860"],"stove/day/sink26_quartz_brass":[1682,858,598,168,"99b02b"],"stove/day/sink26_quartz_black":[1682,858,598,168,"8f1797"],"stove/night/sink26_quartz_brass":[1682,858,598,168,"b0ab73"],"stove/night/sink26_quartz_black":[1682,858,598,168,"b5cb34"],"stove/day/sink26_dark_brass":[1680,860,600,164,"4d13a8"],"stove/day/sink26_dark_black":[1680,860,600,164,"4fe422"],"stove/night/sink26_dark_brass":[1680,860,600,164,"e6c8c1"],"stove/day/plant_quartz":[1752,572,352,324,"e09bf1"],"stove/night/plant_quartz":[1752,572,352,324,"c4693f"],"stove/day/plant_dark":[1750,572,356,324,"31be1e"],"stove/night/plant_dark":[1750,572,356,324,"f283cc"],"stove/day/soap_quartz":[1838,836,100,68,"4678cf"],"stove/night/soap_quartz":[1838,836,100,68,"c73767"],"stove/day/soap_dark":[1840,836,96,74,"bf4635"],"stove/night/soap_dark":[1840,836,96,74,"1b67ed"],"stove/day/soapblk_quartz":[1838,836,100,68,"cd173f"],"stove/night/soapblk_quartz":[1838,836,100,68,"baad2b"],"stove/day/soapblk_dark":[1840,836,96,74,"df13fb"],"stove/night/soapblk_dark":[1840,836,96,74,"69c3fa"],"stove/night/sink26_dark_black":[1680,860,600,164,"a9cf9e"],"stove/day/rinser_quartz_brass":[2040,884,86,32,"a2ce66"],"stove/night/rinser_quartz_brass":[2040,884,86,32,"97028a"],"stove/day/rinser_quartz_black":[2040,884,86,32,"5b515a"],"stove/night/rinser_quartz_black":[2040,884,86,32,"22d82e"],"stove/day/rinser_dark_brass":[2040,884,86,32,"3fefc5"],"stove/day/rinser_dark_black":[2040,884,86,32,"838638"],"stove/night/rinser_dark_brass":[2040,884,86,32,"e1ca67"],"stove/night/rinser_dark_black":[2040,884,86,32,"ed78d7"],"stove/day/messy_quartz_brass":[0,616,2670,880,"186257"],"stove/night/messy_quartz_brass":[0,616,2670,880,"c92bff"],"stove/night/messy_quartz_black":[0,616,2670,880,"cab230"],"stove/day/messy_quartz_black":[0,616,2670,880,"df42df"],"stove/day/messy_dark_brass":[0,616,2670,880,"25f2a4"],"stove/day/messy_dark_black":[0,616,2670,880,"230718"],"stove/night/messy_dark_black":[0,616,2670,880,"9c8a35"],"stove/night/messy_dark_brass":[0,616,2670,880,"b100a8"],"main/today":[0,0,2688,1512,"07bc72"],"main/night/base_quartz":[0,0,2688,1512,"41ce96"],"main/day/base_quartz":[0,0,2688,1512,"045661"],"main/day/metal_quartz":[200,368,1880,872,"bb9486"],"main/night/metal_quartz":[178,346,1926,918,"7d408c"],"main/night/base_dark":[0,0,2688,1512,"48c504"],"main/day/base_dark":[0,0,2688,1512,"125aaa"],"main/day/metal_dark":[200,368,1880,872,"b52f55"],"main/night/metal_dark":[178,346,1926,918,"83148a"],"main/night/speed":[0,1082,188,430,"d66e1f"],"main/day/speed":[0,1082,188,430,"ca9d18"],"main/night/mw_brass":[0,1082,188,430,"7c4d72"],"main/day/mw_brass":[0,1082,188,430,"3b7e60"],"main/night/mw_black":[0,1082,188,430,"799db3"],"main/day/mw_black":[0,1082,188,430,"2ff630"],"main/night/pans_brass":[0,1082,188,430,"f9ffca"],"main/day/pans_brass":[0,1082,188,430,"cc7714"],"main/day/hoodglass":[0,296,136,184,"a44012"],"main/night/pans_black":[0,1082,188,430,"d2dac7"],"main/night/hoodglass":[0,296,136,184,"a1b474"],"main/day/pans_black":[0,1082,188,430,"73c702"],"main/night/hoodsteel":[0,294,134,186,"0e8068"],"main/day/hoodsteel":[0,294,134,186,"cc63f5"],"main/night/nookdoors_brass":[862,156,366,544,"97ec09"],"main/day/nookdoors_brass":[862,156,366,544,"3d41af"],"main/night/nookdoors_black":[862,156,366,544,"2fac71"],"main/day/nookdoors_black":[862,156,366,544,"680f26"],"main/night/nookgarage_brass":[860,454,362,244,"90e617"],"main/day/nookgarage_brass":[860,454,362,244,"385015"],"main/night/nookgarage_black":[860,454,362,244,"dd7df3"],"main/day/nookgarage_black":[860,454,362,244,"27e0a3"],"main/night/nookfluted_brass":[862,456,354,244,"495c8b"],"main/day/nookfluted_brass":[862,456,354,244,"4f03cc"],"main/night/nookfluted_black":[862,456,354,244,"17af64"],"main/day/nookfluted_black":[862,456,354,244,"9f8bf3"],"main/night/charging_brass":[860,454,364,246,"a0b254"],"main/day/charging_brass":[860,454,364,246,"984b9f"],"main/night/charging_black":[860,454,364,246,"65f00a"],"main/day/charging_black":[860,454,364,246,"3943d3"],"main/night/puja_brass":[862,452,360,248,"5c24e6"],"main/day/puja_brass":[862,452,360,248,"807fbf"],"main/night/puja_black":[862,452,360,248,"7968ce"],"main/day/puja_black":[862,452,360,248,"d99713"],"main/day/dwdrawers_brass":[680,988,398,492,"9163b1"],"main/night/dwdrawers_brass":[680,988,398,492,"439a53"],"main/night/dwdrawers_black":[680,988,398,492,"06b8d7"],"main/day/dwdrawers_black":[680,988,398,492,"3251f8"],"main/day/dwopen":[540,988,558,524,"41b3bc"],"main/night/dwopen":[540,988,558,524,"0059d7"],"main/day/dwdrawersopen_brass":[630,988,448,468,"8978a9"],"main/night/dwdrawersopen_brass":[630,988,448,468,"2c7bbc"],"main/night/dwdrawersopen_black":[630,988,448,468,"131aa2"],"main/day/dwdrawersopen_black":[630,988,448,468,"3b8f7f"],"main/day/doorglass_brass":[1854,256,398,1256,"14e229"],"main/night/doorglass_brass":[1854,256,398,1256,"40cde8"],"main/night/doorglass_black":[1854,256,398,1256,"6b1017"],"main/day/doorglass_black":[1854,256,398,1256,"328f4d"],"main/day/doorbifold_brass":[1854,258,398,1254,"5ce68c"],"main/night/doorbifold_brass":[1854,258,398,1254,"af9a73"],"main/night/doorbifold_black":[1854,258,398,1254,"8abdd1"],"main/day/doorbifold_black":[1854,258,398,1254,"d53807"],"main/day/wallapothecary_brass":[1586,314,340,636,"2308c0"],"main/night/wallapothecary_black":[1586,314,340,636,"49da87"],"main/night/wallapothecary_brass":[1586,314,340,636,"872ed2"],"main/day/wallapothecary_black":[1586,314,340,636,"c35dc8"],"main/day/wallcafe_brass":[1550,262,390,1040,"2db5d0"],"main/night/wallcafe_black":[1550,262,390,1040,"68100c"],"main/night/wallcafe_brass":[1550,262,390,1040,"5bf267"],"main/day/wallcafe_black":[1550,262,390,1040,"65b664"],"main/day/walloak":[1550,260,392,1040,"6357f2"],"main/night/walloak":[1550,260,392,1040,"c491ea"],"main/night/wallherbs_brass":[1550,262,390,1038,"846b99"],"main/day/wallherbs_brass":[1550,262,390,1038,"a4be8e"],"main/night/wallherbs_black":[1550,262,390,1038,"59edf9"],"main/night/fall":[1546,928,74,556,"5691b6"],"main/day/wallherbs_black":[1550,262,390,1038,"af6a3f"],"main/day/fall":[1546,928,74,556,"b6fd7c"],"main/night/grid":[160,0,404,410,"16ee27"],"main/day/grid":[160,0,404,410,"f34b0d"],"main/day/gridblk":[160,0,404,410,"9d9c7b"],"main/night/gridblk":[160,0,404,410,"1967a9"],"main/day/pipesblk":[188,10,376,438,"0e8132"],"main/night/pipes":[188,12,374,436,"0bf4ce"],"main/night/pipesblk":[188,10,376,438,"82fd8b"],"main/day/pipes":[188,12,374,436,"c6cd65"],"main/day/dishshelves_brass":[442,132,450,584,"44e958"],"main/night/dishshelves_brass":[442,132,450,584,"e647a4"],"main/night/dishshelves_black":[442,132,450,584,"1f05b2"],"main/day/dishshelves_black":[442,132,450,584,"8ab042"],"main/day/dishdrying_brass":[442,132,448,582,"ecef59"],"main/night/dishdrying_black":[442,132,448,582,"fa1f31"],"main/night/dishdrying_brass":[442,132,448,582,"1d1923"],"main/day/dishdrying_black":[442,132,448,582,"36f310"],"main/night/sink24_quartz_brass":[272,900,492,124,"7887c7"],"main/day/sink24_quartz_brass":[272,900,492,124,"ddda42"],"main/day/sink24_quartz_black":[272,900,492,124,"20259a"],"main/night/sink24_quartz_black":[272,900,492,124,"c50b7f"],"main/night/sink24_dark_brass":[272,898,492,126,"681cf9"],"main/day/sink24_dark_brass":[272,898,492,126,"a4ef2b"],"main/day/sink24_dark_black":[272,898,492,126,"640649"],"main/night/sink24_dark_black":[272,898,492,126,"3def6f"],"main/night/sink26_quartz_brass":[248,898,536,130,"1a26b1"],"main/day/sink26_quartz_brass":[248,898,536,130,"f3e9d3"],"main/day/sink26_quartz_black":[248,898,536,130,"390d9f"],"main/night/sink26_quartz_black":[248,898,536,130,"9b93a5"],"main/night/sink26_dark_brass":[248,896,536,132,"67fdef"],"main/day/sink26_dark_brass":[248,896,536,132,"4956fa"],"main/day/sink26_dark_black":[248,896,536,132,"9b2d0b"],"main/night/plant_quartz":[302,626,334,300,"42418f"],"main/day/plant_quartz":[302,626,334,300,"20ed8d"],"main/night/sink26_dark_black":[248,896,536,132,"cb40be"],"main/night/plant_dark":[302,624,334,300,"272b5d"],"main/night/soap_quartz":[402,876,86,74,"554cb4"],"main/day/plant_dark":[302,624,334,300,"2f5109"],"main/day/soap_quartz":[402,876,86,74,"49d7f7"],"main/night/soap_dark":[400,876,90,78,"660986"],"main/night/soapblk_quartz":[402,876,86,74,"5d38a6"],"main/day/soap_dark":[400,876,90,78,"7f1b8f"],"main/night/soapblk_dark":[400,876,90,78,"d5f08b"],"main/day/soapblk_quartz":[402,876,86,74,"be0fba"],"main/day/soapblk_dark":[400,876,90,78,"48c00d"],"main/night/rinser_quartz_brass":[574,894,68,30,"32de98"],"main/night/rinser_quartz_black":[574,894,68,30,"569a7a"],"main/day/rinser_quartz_brass":[574,894,68,30,"362b22"],"main/day/rinser_quartz_black":[574,894,68,30,"c00aad"],"main/night/rinser_dark_brass":[574,894,68,30,"684c11"],"main/night/rinser_dark_black":[574,894,68,30,"743a9c"],"main/day/rinser_dark_brass":[574,894,68,30,"f090cd"],"main/day/rinser_dark_black":[574,894,68,30,"6711c8"],"main/day/fridgemess":[2334,268,354,1244,"dc9550"],"main/night/fridgemess":[2334,268,354,1244,"913914"],"main/day/messy_quartz":[84,666,1740,846,"debe02"],"main/night/messy_quartz":[84,666,1740,846,"975d51"],"main/day/messy_dark":[84,666,1740,846,"18c7ba"],"main/night/messyfall":[1562,950,98,430,"edb369"],"main/day/messyfall":[1562,950,98,430,"19227b"],"main/night/messy_dark":[84,666,1740,846,"4cb1b4"],"side/today":[0,0,2688,1512,"184dfc"],"side/day/metal_quartz":[1192,588,724,538,"937eec"],"side/night/base_quartz":[0,0,2688,1512,"203cea"],"side/day/base_quartz":[0,0,2688,1512,"c00d1a"],"side/night/base_dark":[0,0,2688,1512,"63fad1"],"side/night/metal_quartz":[1168,566,772,582,"796270"],"side/day/base_dark":[0,0,2688,1512,"e5af46"],"side/day/metal_dark":[1192,588,724,538,"215dd4"],"side/night/beads":[1186,608,34,140,"35573d"],"side/day/beads":[1186,608,34,140,"8425a9"],"side/night/metal_dark":[1168,566,772,584,"708567"],"side/day/narrow_brass":[1034,174,1018,502,"e998ae"],"side/night/narrow_brass":[1034,174,1018,502,"a9f670"],"side/night/narrow_black":[1034,174,1018,502,"dfdfcc"],"side/day/narrow_black":[1034,174,1018,502,"6d40ce"],"side/day/wide_brass":[1036,176,1014,498,"a24304"],"side/night/wide_brass":[1036,176,1014,498,"0b887c"],"side/night/wide_black":[1036,176,1014,498,"659aae"],"side/day/wide_black":[1036,176,1014,498,"50c389"],"side/night/wine_brass":[1832,1016,230,430,"42fbd6"],"side/night/wine_black":[1832,1016,230,430,"59e0cb"],"side/day/wine_brass":[1832,1016,230,430,"2c38e9"],"side/night/fall":[976,932,60,558,"6a6e73"],"side/day/fall":[976,932,60,558,"db1b58"],"side/day/wine_black":[1832,1016,230,430,"c8ec77"],"side/day/messy_quartz":[842,778,806,704,"3f4512"],"side/night/messy_quartz":[842,778,806,704,"7d83b0"],"side/day/messy_dark":[842,778,806,704,"454d32"],"side/night/messyfall":[970,918,70,564,"1baff7"],"side/night/messy_dark":[842,778,806,704,"7b753d"],"side/day/messyfall":[970,918,70,564,"686ca7"],"fridge/today":[0,0,2688,1512,"aef0e0"],"fridge/day/metal_quartz":[322,784,236,696,"456b05"],"fridge/day/base_quartz":[0,0,2688,1512,"16b446"],"fridge/night/base_quartz":[0,0,2688,1512,"caa544"],"fridge/night/metal_quartz":[318,762,264,732,"3a53f4"],"fridge/day/metal_dark":[322,784,236,696,"6dfa29"],"fridge/day/base_dark":[0,0,2688,1512,"1898b8"],"fridge/night/base_dark":[0,0,2688,1512,"faf658"],"fridge/night/metal_dark":[310,762,272,732,"246a4c"],"fridge/day/doorglass_brass":[86,224,790,1230,"0990e5"],"fridge/day/doorglass_black":[86,224,790,1230,"6adffc"],"fridge/night/doorglass_brass":[86,224,790,1230,"9d8f85"],"fridge/night/doorglass_black":[86,224,790,1230,"98593e"],"fridge/day/doorbifold_brass":[78,214,800,1242,"88f23a"],"fridge/night/doorbifold_brass":[78,214,800,1242,"efc28e"],"fridge/day/doorbifold_black":[78,214,800,1242,"76eeaa"],"fridge/night/doorbifold_black":[78,214,800,1242,"f64a00"],"fridge/day/fall_brass":[446,1070,2242,442,"b97d08"],"fridge/night/fall_black":[446,1070,2242,442,"10dc36"],"fridge/night/fall_brass":[446,1070,2242,442,"10dc36"],"fridge/day/fall_black":[446,1070,2242,442,"b97d08"],"fridge/day/midcharcoal":[1362,650,192,248,"d2baad"],"fridge/night/midcharcoal":[1362,650,192,248,"f3600d"],"fridge/day/shelves":[1364,364,192,320,"592798"],"fridge/night/shelves":[1364,364,192,320,"5c08bb"],"fridge/day/topcharcoal":[1364,366,192,318,"d62321"],"fridge/night/topcharcoal":[1364,366,192,318,"e6f300"],"fridge/day/shelvescharcoal":[1362,366,194,318,"a44f56"],"fridge/night/shelvescharcoal":[1362,366,194,318,"44aebf"],"fridge/day/topdoor_brass":[1362,366,194,318,"7f1c9e"],"fridge/night/topdoor_brass":[1362,366,194,318,"77f918"],"fridge/night/topdoor_black":[1362,366,194,318,"5b1cfd"],"fridge/day/topdoor_black":[1362,366,194,318,"c515c5"],"fridge/night/topfluted_brass":[1362,366,194,318,"a78d04"],"fridge/day/topfluted_brass":[1362,366,194,318,"cbc842"],"fridge/day/topfluted_black":[1362,366,194,318,"1d36a4"],"fridge/night/topfluted_black":[1362,366,194,318,"b5a2f1"],"fridge/night/drawers2_brass":[1348,882,208,426,"74a673"],"fridge/day/drawers2_brass":[1348,882,208,426,"691fb8"],"fridge/night/drawers2_black":[1348,882,208,426,"91b4b4"],"fridge/day/drawers2_black":[1348,882,208,426,"129650"],"fridge/night/drawers3_brass":[1348,880,208,428,"2f8f62"],"fridge/day/drawers3_brass":[1348,880,208,428,"eb49fc"],"fridge/day/drawers3_black":[1348,880,208,428,"c3571b"],"fridge/night/drawers3_black":[1348,880,208,428,"cde69b"],"fridge/day/basket_brass":[1348,884,206,424,"9cdefa"],"fridge/night/basket_brass":[1348,884,206,424,"328346"],"fridge/day/basket_black":[1348,884,206,424,"a87bf5"],"fridge/night/basket_black":[1348,884,206,424,"1d7c65"],"fridge/day/outshade":[1380,892,208,90,"b3b94a"],"fridge/day/out":[1376,676,244,260,"fec5cf"],"fridge/night/out":[1376,676,244,260,"4b9e27"],"fridge/night/outshade":[1380,892,208,90,"c906cb"],"fridge/day/outcharcoal":[1376,676,244,260,"c500c7"],"fridge/night/outcharcoal":[1376,676,244,260,"b56475"],"fridge/day/wallapothecary_brass":[0,136,334,996,"2ea0bc"],"fridge/day/wallapothecary_black":[0,136,334,996,"4ad232"],"fridge/night/wallapothecary_black":[0,136,334,996,"69805d"],"fridge/night/wallapothecary_brass":[0,136,334,996,"17b2dd"],"fridge/day/wallcafe_brass":[0,118,282,1106,"a343fb"],"fridge/night/wallcafe_black":[0,118,282,1106,"257eb1"],"fridge/day/wallcafe_black":[0,118,282,1106,"e9d6d3"],"fridge/night/wallcafe_brass":[0,118,282,1106,"e44d34"],"fridge/day/walloak":[0,116,280,1108,"0d73c2"],"fridge/night/walloak":[0,116,280,1108,"5e355a"],"fridge/day/wallherbs_brass":[0,118,282,1106,"38ae07"],"fridge/night/wallherbs_brass":[0,118,282,1106,"b191d1"],"fridge/day/wallherbs_black":[0,118,282,1106,"fda479"],"fridge/night/wallherbs_black":[0,118,282,1106,"13f0c7"],"fridge/day/glassnarrow":[2398,0,290,708,"d33e11"],"fridge/night/glassnarrow":[2398,0,290,708,"a63261"],"fridge/day/glasswide":[2410,0,278,708,"87b26e"],"fridge/night/glasswide":[2410,0,278,708,"a6d437"],"fridge/day/fridgemess":[878,502,480,648,"21bf38"],"fridge/night/fridgemess":[878,502,480,648,"b20161"],"fridge/day/messy_quartz":[0,922,2688,590,"0def9f"],"fridge/night/messy_quartz":[0,922,2688,590,"693323"],"fridge/day/messy_dark":[0,922,2688,590,"858247"],"fridge/day/messyfall":[2096,922,592,590,"259d48"],"fridge/night/messy_dark":[0,922,2688,590,"8f41d4"],"fridge/night/messyfall":[2096,922,592,590,"a05e5e"],"sink/today":[0,0,1152,864,"6bed9c"],"sink/night/base_quartz":[0,0,1152,864,"ee7664"],"sink/day/base_quartz":[0,0,1152,864,"cea144"],"sink/day/metal_quartz":[424,36,410,718,"c0034d"],"sink/night/base_dark":[0,0,1152,864,"ab682c"],"sink/day/base_dark":[0,0,1152,864,"b3b3c3"],"sink/night/metal_quartz":[400,12,444,756,"0ec0cd"],"sink/day/metal_dark":[424,36,410,718,"ec4811"],"sink/night/metal_dark":[400,12,444,756,"2798f5"],"sink/day/dwdrawers_quartz_brass":[794,526,358,338,"6945bd"],"sink/night/dwdrawers_quartz_black":[794,526,358,338,"574f79"],"sink/day/dwdrawers_quartz_black":[794,526,358,338,"14a133"],"sink/night/dwdrawers_quartz_brass":[794,526,358,338,"84829e"],"sink/day/dwdrawers_dark_brass":[794,526,358,338,"909746"],"sink/day/dwdrawers_dark_black":[794,526,358,338,"d2ce10"],"sink/night/dwdrawers_dark_black":[794,526,358,338,"248eb3"],"sink/night/dwdrawers_dark_brass":[794,526,358,338,"b51dcf"],"sink/day/sink24_quartz_brass":[222,278,686,430,"ea0697"],"sink/night/sink24_quartz_brass":[222,278,686,430,"116db0"],"sink/day/sink24_quartz_black":[222,278,686,430,"c33e57"],"sink/night/sink24_quartz_black":[222,278,686,430,"6e3137"],"sink/day/sink24_dark_brass":[224,278,684,430,"2ec3d0"],"sink/night/sink24_dark_brass":[224,278,684,430,"3d11c7"],"sink/day/sink24_dark_black":[224,278,684,430,"c2e173"],"sink/night/sink24_dark_black":[224,278,684,430,"1c63b3"],"sink/day/sink26_quartz_brass":[198,276,710,432,"f581c0"],"sink/night/sink26_quartz_brass":[198,276,710,432,"d0a6a3"],"sink/day/sink26_quartz_black":[198,276,710,432,"c37ad9"],"sink/night/sink26_quartz_black":[198,276,710,432,"1624a9"],"sink/day/sink26_dark_brass":[198,276,710,432,"b0f6c2"],"sink/night/sink26_dark_brass":[198,276,710,432,"d52d7b"],"sink/day/plant_quartz":[188,36,244,266,"72bc0e"],"sink/night/plant_quartz":[188,36,244,266,"1e424d"],"sink/day/plant_dark":[190,36,240,266,"cf37f6"],"sink/night/plant_dark":[190,36,240,266,"076622"],"sink/day/soap_quartz":[272,254,148,116,"a0e4bc"],"sink/night/soap_quartz":[272,254,148,116,"41905a"],"sink/day/soap_dark":[280,256,142,112,"31d865"],"sink/night/soap_dark":[280,256,142,112,"67d832"],"sink/day/soapblk_quartz":[272,254,148,116,"8e0ae2"],"sink/night/soapblk_quartz":[272,254,148,116,"be0cfd"],"sink/day/sink26_dark_black":[198,276,710,432,"969cc8"],"sink/day/soapblk_dark":[280,256,142,112,"a89477"],"sink/night/sink26_dark_black":[198,276,710,432,"cfb567"],"sink/night/soapblk_dark":[280,256,142,112,"ae9b31"],"sink/day/rinser_quartz_brass":[512,272,94,50,"58049e"],"sink/day/rinser_quartz_black":[512,272,94,50,"e8cf3b"],"sink/night/rinser_quartz_brass":[512,272,94,50,"59308a"],"sink/night/rinser_quartz_black":[512,272,94,50,"d4382d"],"sink/day/rinser_dark_brass":[512,272,90,50,"89b897"],"sink/day/rinser_dark_black":[512,272,90,50,"28f88b"],"sink/night/rinser_dark_brass":[512,272,90,50,"400c3e"],"sink/night/rinser_dark_black":[512,272,90,50,"07d58c"],"sink/day/messy_quartz":[50,0,1102,492,"21abdb"],"sink/day/messy_dark":[50,0,1102,492,"c02fd4"],"sink/night/messy_quartz":[50,0,1102,492,"ab870d"],"sink/night/messy_dark":[50,0,1102,492,"933f5b"],"sink/day/mat24_quartz_brass":[532,298,300,216,"fa8f69"],"sink/day/mat24_quartz_black":[532,298,300,216,"a09e4c"],"sink/night/mat24_quartz_brass":[532,298,300,216,"6851b8"],"sink/night/mat24_quartz_black":[532,298,300,216,"9272ee"],"sink/day/mat24_dark_brass":[532,298,300,216,"fa8f69"],"sink/day/mat24_dark_black":[532,298,300,216,"a09e4c"],"sink/night/mat24_dark_brass":[532,298,300,216,"1a2840"],"sink/night/mat24_dark_black":[532,298,300,216,"c39e03"],"sink/day/board24_quartz":[240,350,278,280,"204bf3"],"sink/night/board24_quartz":[240,350,278,280,"5889ba"],"sink/day/board24_dark":[240,350,278,280,"204bf3"],"sink/night/board24_dark":[240,350,278,280,"fe5080"],"sink/day/mat26_quartz_brass":[548,286,294,230,"e05dd4"],"sink/night/mat26_quartz_brass":[548,286,294,230,"852a5a"],"sink/day/mat26_quartz_black":[548,286,294,230,"28abe8"],"sink/night/mat26_quartz_black":[548,286,294,230,"db13a3"],"sink/day/mat26_dark_brass":[548,286,294,230,"e05dd4"],"sink/day/mat26_dark_black":[548,286,294,230,"28abe8"],"sink/night/mat26_dark_brass":[548,286,294,230,"16e878"],"sink/night/mat26_dark_black":[548,286,294,230,"314805"],"sink/day/board26_quartz":[224,356,328,298,"7eb393"],"sink/night/board26_quartz":[224,356,328,298,"f89c8b"],"sink/day/board26_dark":[224,356,328,298,"7eb393"],"sink/night/board26_dark":[224,356,328,298,"94721b"],"lookup/night/base":[0,0,1728,1152,"796000"],"lookup/day/base":[0,0,1728,1152,"496884"],"lookup/day/grid":[0,0,1728,1152,"e74c9e"],"lookup/night/grid":[0,0,1728,1152,"1b65fc"],"lookup/day/gridblk":[0,0,1728,1152,"0fd29e"],"lookup/night/gridblk":[0,0,1728,1152,"894b6e"],"lookup/day/pipes":[0,0,1728,1152,"07591b"],"lookup/night/pipes":[0,0,1728,1152,"4af28e"],"lookup/day/pipesblk":[0,0,1728,1152,"44d98c"],"lookup/night/pipesblk":[0,0,1728,1152,"e05542"],"sides/today":[0,0,1752,1152,"ef1d00"],"sides/night/base":[0,0,1752,1152,"1998e4"],"sides/day/base":[0,0,1752,1152,"67ed54"],"sides/day/today":[314,0,1438,1060,"829e4b"],"sides/night/today":[314,0,1438,1060,"15d6e5"],"sides/day/rails":[330,158,1198,994,"1494f8"],"sides/night/rails":[330,158,1198,994,"54b5b3"],"sides/day/railsblk":[330,160,1198,992,"703444"],"sides/night/railsblk":[330,160,1198,992,"9001e4"],"sides/day/yamazaki":[322,276,1200,876,"4c98ff"],"sides/night/yamazaki":[322,276,1200,876,"459b10"],"sides/day/pegwhite":[322,32,1214,1076,"f919fb"],"sides/night/pegwhite":[322,32,1214,1076,"a70bf6"],"sides/day/pegblack":[322,82,1214,986,"5c7db9"],"sides/day/hw":[0,392,138,508,"ff3761"],"sides/night/hw":[0,392,138,508,"fcb98c"],"sides/night/pegblack":[322,82,1214,986,"d54283"],"sidesP/today":[0,0,896,1152,"eabded"],"sidesP/night/base":[0,0,896,1152,"669d69"],"sidesP/day/base":[0,0,896,1152,"2975cc"],"sidesP/day/rails":[80,158,674,994,"48af5e"],"sidesP/day/today":[66,0,830,1058,"5f27e5"],"sidesP/night/today":[66,0,830,1058,"982219"],"sidesP/night/rails":[80,158,674,994,"9a8485"],"sidesP/day/railsblk":[80,160,676,992,"ab0a8c"],"sidesP/night/railsblk":[80,160,676,992,"638ae1"],"sidesP/day/yamazaki":[74,278,674,874,"c4af22"],"sidesP/night/yamazaki":[74,278,674,874,"a2f04e"],"sidesP/day/pegwhite":[74,34,690,1074,"86289c"],"sidesP/night/pegwhite":[74,34,690,1074,"db2b74"],"sidesP/day/pegblack":[74,84,690,982,"caef9c"],"sidesP/night/pegblack":[74,84,690,982,"fea8a4"]},"tiny":{"full":"data:image/webp;base64,UklGRnwCAABXRUJQVlA4IHACAAAwDQCdASpIACgAPtFcpFAoJKMipnqrUQAaCWUAxCr1aAqfUE/1zWovbqMGZmqnUUczszN/rl/vTXPdFF6homOeS4gzTnXMabfdrxOWCjJJUfIvdPZJb2Ozzj08VIceuve2pwM4rOQ1wKWD+abppYfmg1AA/llpNh5SrkWas/q95ez5BvhJ147Jd9aRB3TC99pv9/rEtiDN+Nft+StOWlLoRbjZ8cuRG5oFS9hfmb03DD3fb+I8bWN0K2ryeeiRaQ+3MUyLw8vEWlaqImdnZ0HyhYlOd+9VKPevEtwWvVLqbWiRl8bWHf8MxM5M1jjbTU2II581BM8BUdfIdlfGVfABqoeEXpSDecT/FXTccab9kB/1VXFaPnZRp5Jav5Q4kaka18GF1cHdjcTpT7PEOSXUPJk7D+HmPfhXKPxKdTZP1aDctWNJrWCRobPMU0qQPLk/zDA6LSrKCj+j4UlLAO2pYipqBwMsH0KYDd7KDT8tp+bB26l9ldlPnPOTYQozpqkGa0gr+iP6+0USY8fG/21kwUoELFXQny+JdDwriqaSs5AD8OOMOYoBLknG8zDy2jyfaeKaubaI6crivTJLfw0+JvMP/spfEEWC397yM9eo5QNgtpVoK/L1x/zF+bx0YV5zzdCjKSmw8xIIrSc/yiHBNqwWV/htIEacPlrbpAzgEtVGABtXNF0D/yVln+4zHN9e3LSZ0H2meu7Cma9oo+pA8ZSHOebj7ErpifK9g0mgq4t4Q9rrv9BAvaxOlZclcJbSUV9fK1gUIGI64SsH/TzqF/ESzEAvefQscxhUcOuRS2YDWE3ZU1UnrbsiD63nIAA=","stove":"data:image/webp;base64,UklGRpQCAABXRUJQVlA4IIgCAACwDQCdASpIACgAPslSokunpKMhrvbe+PAZCWMAv9G9Ofyz2YMwZqs1CWsaLsvXSslnh7LwiZfmZvDkJ0CzqP4DRYVxuZHe01r8YNpIl0TVUp0qd1aSVw/QedS4JGhAKAQ0j2f3JWUnYCK1NodQwOqwFhiqnXAAAP7nKP7xfY0gKFWDkCppdvzsyCxGB46sca0iDfytc0JTx5YIqVaHioeQ878yRMqZWbw4xvZoh/hifwWoWdeA1VIRpt7DqgOgVAWzxp3PYKsc2nSVcXp9a1qdHigQ/jMS/PIc/j2IWBLS1uG+QoqqVFdE3HaK9E3Mwc21d6IJ/nJ1N75MKIRIfHjNTSByBC6Liar2XAZ+R14oQvWXloFihieusvRZTCdp0SzM7vnYdk+QtVPp+TOuofgNU5Q5xq84thbOviETp3yfH+Z2VL1jDN87p2m+hqnQmhh5be6/WSDc/IIOO3f5DrVVpnD2xZbBnsLtbuhFmMojK2W0KMm98UahelzC7lN2tv7ZPCSWPzYu7eOsnYXtU8duCW2MQjEjlY+HaZ8d4BlL72nN/GdewsUxe9YoSwcv36lOPuTCgBxru+fiI3kr6bXZKf7XfWvX90NhQi907e+qCsmD/ZFziStiX59MiB6GALjk4hJj4k5H6nZCwD0DcNveyElCThw2vC4JmFPrplg8GegScMJl8mqGdauekBDfp7lJ4Dn2QoMbbX+Zb7wwsfLy4q1hl9gpewxyOwk9aU7e5DNWi857SxyIc6m85qTWQNamW3WX4eKRRRDua2YJhskx8BMHVY8+MYTrHfKOK6Gz6Wt6/AmmDYky+kucGvD6XJjlaKgtTs2802MOesJeqPVp6M8NIIhAAAA=","main":"data:image/webp;base64,UklGRmwCAABXRUJQVlA4IGACAAAQDgCdASpIACgAPtFYpE8oJKMiKJv66QAaCWUAxJQ9BPK97Bhtjc4D5G+fZlNr9nuY5RdbLRcclBb2HmtzMS1FBTb+4ueFidsNIAVDGPQPXCHQ8iolShK8cBbTuw0b3Q4B2SCuA4Yos5WVBS/jdDtgKOreQM8jZg4AAP7Tnyb1GnSmYtODoP06qQI6F12U2YxDMQk7CXYATZohTJysZrFHxzG7+MI15xjxEgJGgAHk62EEmyAEQVXBh1q/5eIWu5bxbIZw35tHzJVw3ePzr6VI5zv7HPwUiTQGF21g1S9gC04Ax729d4KkT6uGKnPvccgfwZYTFAqPTR+cxotJvTiQSxsppDJUpTeOnG2d38Vawku260HY+Qe2QoV14phfLXQFuQ7vHb7APzMZx0Lf7bHDh4DqMMmgFnDdr9krKNHpnvkIg8IAkT6lucyQP14UuOccAA1Jg+5yz2rQRd3o2pOvk5S9EjlgHuuttPOGij8qPmqkLo6SueF7ceqAWuhDXWZ0ZZD4mPtJ2vPZuh7PZxb4HDrYjwfjZ9HeoSywiy0ZYns7nc3HrOMY/cy2oj4bb1cEsMx999PV5hLqQnjklk1kvwhGYSGzbbuOoL6rN/FSfwESpKmo8Nw2tywvOFYZqlV+KiKeo6MahzVLQhbY2CoOxoLiOcuR8kXOaaqBPoXRseT63bDOmtszEyBKhmTxMJXZNIz41sqqBaeu6XkGvnoZ2lgQaZR4uh1nHknQyWHyGtzmAnBx4VPyou2YwsGygwf3XuYiw0KAaGsjF9Kn4kj/Rr58GPGEyUlJDfJ+YiAAAA==","side":"data:image/webp;base64,UklGRngCAABXRUJQVlA4IGwCAACQDQCdASpIACgAPtFcpU8oJKMiKJgLoQAaCWUAw+BfsWhf9T1LSLIQctJhS9xenFIGVG0BvG3/ffIC9mNAdUOmXVmrItuuwNFS1MHf9o3zyjSnbvF47obXNunsD6//iL4yFaVHWCLG1QP2LhUe9plJ5IJJ3OAA3H1+p0W3h1DEP3uMoFra72CSvrGY1uMjDGxeglyYmeF2bO8QyFz6jLLs72dEGxfbASmnShWMawHTYdtDlFcWI4JNB2GjdhwQj4SR+nR9KAIX6kiET648cZ9QBfmm6qJNrkVnaDjquWAZeUfxx5Zz7umeqbo54zP3cyy1fIH8HjAigNlNERX6O971H8blQaCgt6XDGCxhxj1vGH4gPKC6GChkHpcVi7bvfnmEmHNzO/ipQf+4J6qNugTX0dnh6Ug+lznL6TKd+gw5AS/NQdK2M9W6Ktg94KXvWx7IUT1Ab399S8YXjxlTUaobM7HQ9tRrgCqMUuboh5Lcr/Nb8L35kFrXKbYDwJRKwMkFCMc1lj+k3+GEVh/KweElWvWPsaVKe3NyRnZxn7K7/dxSefWxPhbEyjajt2dqClm5w2bEeVw/pdz+PCJpFb3ReIGFIoFFhk5jbd6bpwX3Rlnf4cpUlyAuz5jMS8nG8ptphnQ6az13Q5jR00XdVMgVUr08z7gYKw6KA4LysWiQ1O1l11GcNKvwvYg4hrWwlgj7Z+RNtxjv/8RTOrMkVITWGcegSl/qf3Y3NMcGBayOTqCxrmCDHeEMQSx8jAi0acT8bSM5TKe4qdZ07GCGSOkfcvQczIpid56xdYWLrHRrWN0P3VwCCDysPRAAAA==","fridge":"data:image/webp;base64,UklGRmICAABXRUJQVlA4IFYCAADwDQCdASpIACgAPtFipVCoJSMipFgM6QAaCWUAxgr09g521PRlx8bJ4P9NqvMUUnyfB0PPeVHE+7QYHCEtXVFX5TMWV4Y9bO5GQsUX+u289HDePisKa8g7HZd8FOnyM6TZ6Y9ZSOQWUQ99JyZbmBUWdLPUE1wkaAAA/tuRxMoewSkRXqR4kg15+VMtBwTPtpZREeWdhkd0QTqQ54VWeuLNuZD4DFep6B9I//+iJfCbYUv2FUVXNn8hkMXjJBoGFOev+lsppkDFfshMl8Gp929f3gXv3K8IVByQF3IMJiR4YxUC7wzgB3KMq1ihdxC/pIh3jE6s3HjWndVw4M8Tj9UtlcvNVQxVsjpvG9pBr90tRY7gUDGXMgA+BG5phyYPRmITBs0KhiUFiwA/D8Y0Qmb3R5kVPOvnLJzRTwSk9AKw97Qt0S7aM1DbYzo67qxrf1f1VAmq3u9TtzKi9XfuPobpWfrNc7FeiWDH6RNzl+9PbOuPiQO9B2WiHLQS7pnoqWKI8wBNIhvm97CyFbJR7HlU2MFtXMHqdqaobQEkIrFzSqnpEc/45peobG2M+gQRJCy+xntDnhjoDgu1FfaJE0CFoDn9a1ZCjAmTBort9VrqgeIUTJ5FNu5aYE04HSJa4U6EfIuRdHXfe/XwtMTJuVM2sE2wlWfEYv2Dut0tPQunILM/FwT1gtPZAtU10/lplbq/2QW8tEL5CfWa4Wm59JgIEMU11uUexCMW+RiQxNiVSud155UjvfOrGmeJsUrZIVkmToO/6mXEhqAMWeeteEYdgBIkwAAA","sink":"data:image/webp;base64,UklGRvoCAABXRUJQVlA4IO4CAACQEACdASpIADYAPtFWok4oJCKiLnOdEQAaCWcAzJr17Dr2sy8AgnKGVxuFhPek2gM1Tp4rFjk4txSsGlNRjlw0c6I29HmGD/cpH5jHBpnR3rSX7Wnkz8UEVyMC87QJ59Tq9NytDEfVZ4re8Xtd+7myO//DQGECReWpt8wbvyKIvpBjYcUkKoEjn7EYDAAA/urbrUs45kVHFzDBWpzMcwwSTSFAwrEko4dYp8na2McF9e5xoLAnL+Dv9gEbe+rfeP3kuend5tffge4RC6YDz2Y7/HdEl4fGtMZUXyIF0Kb1ULRDujvwGdH64xXqRwnC6W6oZPkXwpSf4rx4X8O5IgXKqEsLlDcBzTGgv6kQHxSexXgCqXGkn2Bs7NC3BQAN9xvvyORQJIzNHmC3jWMdETb62W6XC7taYAc1VPuwoIZxSavjHmci4i+jYr5AoN4JFqsjWwHJ//J/Xk0Gaza+DkSe1R/ru2HbLPa9cdpzpq+aFa3OYvUr4lGBQqVZOxMAaOcg5RHoqyWii/Ho+eOP3Gj1gA91FxEYarTrObouI9OqpjqD0co+Gz0Bz2cbOmKXExJJCaDTtPyGOfCDSn4NBWd9iOGFuf7wERRCz0pFZJfTwIjOAJOjMFD/9td2ljl7TELgSbgQkOcFdNFl1DJT7uNfC/Ssi1gAxRLM7n9fcm7NDdhxFfUvtQNCoZcStjI/eKLFgWmp2+o8JzNRGMSI8sCIPmGAZfqI1aiwMzv79Wgv7s58zJ7A/WDTwg5mC5Sr4hCv4e325SlY6J+h5JxAYduBOciVi+5ws4M6hmt8xGYMMuPsOMPyJSHDguw3pfMR1qh0/SytuNrIjBkFmZWDCN22C8LtEn3sxJlkrsP64XvAz6V9iXKMSU34uOrQtvZJz4MIiTwmINUctwlDN9XbJFoG37fhPQhHEPLkr3BSJ1R6ITYmFW04pZZWeB4nAZzGnEUXNFBjNkT4xnTBdK2qxYHDbW8DxgyVsPmP4TwAAAA=","lookup":"data:image/webp;base64,UklGRnIBAABXRUJQVlA4IGYBAAAQCQCdASpIADAAPtFep04oJSOjKJv66QAaCWcAzYXek5J8u+lcx3XfLAcJUPrwrT50LZe+1y6IDFx9ELFrSN0r58JQ3zLBhXui8PEXu+4lygAA/u1Z2AjyRhVzNA+JADrsz3liXsYeQwBWh/uURTaCY9zbc9u1QrD0ruVhRqfZCV1g6CZtwPdeQLS3qBCxFpBldUmzY3rK6zEK7s5nOhFqhLtYbeF9/LEZJk8CsWDTII6PuYI0NtKlUpdNp8fsfP19ByKAa2mh05K06B27sGEcGOofzBC3RWqGLuO4c0SgbeW6T4bNIqAPNt9okQBCsbLRNyjbs0zte5H9m66JavE1UQ1OxXkX9Yp3YAACII/Q9b4zKnAwu8DZZ1fOdp+U2E/PHvpFjxtF+D+Sj4bDoLh7vSePbAw1TKuhN+eBz1djWBCBvbXYyW/tmPqpSkXs93L+72PBGSBvTOb96cdniZlDYm+oAAAA","sides":"data:image/webp;base64,UklGRjoCAABXRUJQVlA4IC4CAAAwDACdASpIAC8APtFWpE0oJKMiLNK+MQAaCWUAv7SQS4baC498nZaQHTGeVwkFlCAj1rBtmlpyuEiLPvt0wFDBR3LccxVS7t8Mo7avorjbb5NtVLM4ljmm1ZkJ9I/XeaJmcVN/eneO2NgAAPIff5lNYqWTFWn6gJmhJMkBTvwKt6qXG0coYKFRztcukvOM6gT5EAncKw3RYwKXqGcUdWwpfxqC+46/SMz5HMsldot/NETpdVS1XUgwGozPdPLv0nB20vUtfg0/ZPeTllHxl67VFi2m2iuWVmcri69hUaRdb/D6RTTcjMcvs5+BPc0XL9+1QgdKPYKNt42Q0pC6232QzMZR5pOiwedvleJayqKTtU1NHTe3pBs9I2RxZctOnG2gTjDIxcmmvF0LgyOcw8OmDIus0Ta3mP3FGAWlNeLcLLzHalRgsbG7HDgbmCY6QM8wta4rTFnv97Q+tCWJdhOHJgkST6jYCMnSdrYH8fdHii6odjE/MeoqVwC1otAe/hII5zkP2Luw0TeqyITHbxYy+qxjgbL4JVtpjmigGhBiP0IHjvwFUwCuD6pKbg4sVV9n+M/pRzs9WF7SlMFA39tb6hjboaY9oihInTfngko9F7Luyd3evcqYnnOiwBM//0mVA+ra01FrtxwGZHoijZCGj2KMXMiecVyvHmQKVRPrXPo1E2izCaSTi4qbkDvGI4+sl7mFYP61CKGQ6AEpFsnm6Tw8YEC9C0+GXG0AAAA=","sidesP":"data:image/webp;base64,UklGRkoDAABXRUJQVlA4ID4DAAAwFACdASpIAF0APs1Wo0unpKMhsRQNIPAZiWcAyz3/6FA9v/9Fm+hYE9UdTW7rEIwvNBDzQSGN+vEjICiDwJq6ObPYtcvAdzIPhBk1t0ql/1tj5p8y5jROd8i/JijqmYPSmVedao3amnNFr3Qry/B6j/Wh9z9iESbJHcjnX6aWmChXO6A8t6Pz4tlNVVOWse8ZuZMcK9tIgoIJRcwdqfYA7VGh11Yb8bJngAD+xqVzATPh1ceTYknmhBRJwl9UIZJvpNZfT2xm0Ku9zZK7+gUz/ChcqkxGHqIx3gdT9R9XIXdr8dW/uEDpjye9MKFPZNVT7bQnuP7Y/VfIfaDZV8BGTE90VszJlsXpX04QiLLQFxPoY0ChfvmadV7Z+0jk2/zSDZ40VqkSTqpenOdYARvZh7IDUiXdYQVqm1zFnzieqPUSS1yAinmZjnPlyoem7H9zB5tKkzwXVl9K4WF3h+nCTwXnpuQ2eApdVAt6c/9mgju/zMYR0KYxJ82OjQniL2bUZOdO14gTo1FS8Uk4kbMvLrFlmAt8hV10uas+QVB9HCOSXK0A5tLr3NSHqovtJ+fNVyLDFWL5RNYG6E1NVC2apu/lh4wJoRiC1ktMBPCG0CDm8AEgPUYT9FpObHR8ZBi+w8AQQmYUUlN3sB82BnafKRMyX0YTDbJrAomUPC43h9eN6YfcUcNiOpRnDZbxc3Vmkyh/U+lFI3fSNVscH0ruAOiDfVLqG7fzJnp1N/VpJXOfTD8Fxx0yrd1P4mQpmXzNiEA5zmAgcwmo9GtU4Oby3Cx4FyHTlEzd3fQCdqVov35nyE4TZ7WFWGgiA/ybS8iktIn0WpKi5gaxQ8kQPnl+aRpOeLUWWBptWIEiwVdlLqNTzKUsxsvaqzzXqCUnGRYy8ZeNgBqD4K5mHwFEYkrpVEr2XXnjTrhlO39Y62Mynf6zwWYpt3LNpLTaE/r8nCsnIS6yjm+4ohGdQ15os+ej6ZJR09rYutIjfm7eilhSl+5uyp38RSoBfwByYhmWJ1JRNrrbtT00rB92LyoxL0OrFE8+XdLsyN0ibDylb06CE5pwJYIKSOujS858d7toBvs5fjYKx0tVQ6n8BlNAAA=="},"stamp":"db7b21"}
+{
+  "title": "Azul Niwas Kitchen",
+  "defaults": {
+    "stone": "quartz",
+    "ends": "straight",
+    "metal": "brass",
+    "hood": "matte",
+    "cook": "conv",
+    "cookopen": "closed",
+    "trash": "closed",
+    "rack": "grid",
+    "look": "room",
+    "sink": "24",
+    "board": false,
+    "mat": false,
+    "soap": true,
+    "rinser": true,
+    "plant": true,
+    "sides": "rails",
+    "dish": "drying",
+    "dw": "bosch",
+    "dwopen": "closed",
+    "nook": "doors",
+    "nookin": "closed",
+    "wall": "apothecary",
+    "door": "split",
+    "glass": "satin",
+    "lower": "keep",
+    "above": "alcove",
+    "lining": "white",
+    "coffee": "in",
+    "below": "wine"
+  },
+  "pairs": [
+    [
+      "cook",
+      "nook",
+      {
+        "conv": [
+          "doors",
+          "garage",
+          "fluted"
+        ],
+        "speed": [
+          "doors",
+          "garage",
+          "fluted"
+        ],
+        "mw": [
+          "breville"
+        ],
+        "pans": [
+          "breville"
+        ]
+      }
+    ]
+  ],
+  "rest": {
+    "cookopen": "closed",
+    "trash": "closed",
+    "look": "room",
+    "dwopen": "closed",
+    "nookin": "closed",
+    "coffee": "in"
+  },
+  "views": [
+    {
+      "id": "full",
+      "name": "Full View",
+      "things": [
+        {
+          "key": "stone",
+          "name": "Countertop",
+          "always": true,
+          "options": [
+            {
+              "v": "quartz",
+              "n": "White",
+              "d": "White quartz with soft veining"
+            },
+            {
+              "v": "dark",
+              "n": "Dark",
+              "d": "The dark countertop you have now"
+            }
+          ],
+          "sub": [
+            {
+              "when": {
+                "stone": "quartz"
+              },
+              "key": "ends",
+              "options": [
+                {
+                  "v": "straight",
+                  "n": "Straight Ends"
+                },
+                {
+                  "v": "waterfall",
+                  "n": "Waterfall Ends"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "metal",
+          "name": "Hardware",
+          "always": true,
+          "options": [
+            {
+              "v": "brass",
+              "n": "Brass",
+              "d": "Brushed brass pulls, faucet and rack"
+            },
+            {
+              "v": "black",
+              "n": "Black",
+              "d": "Matte black pulls, faucet and rack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stove",
+      "name": "Stove",
+      "things": [
+        {
+          "key": "hood",
+          "name": "Hood",
+          "options": [
+            {
+              "v": "matte",
+              "n": "Matte Black",
+              "d": "Hauslane 30 inch, matte black with a glass control panel",
+              "url": "https://hauslane.com/products/uc-ps18?variant=32279696736355"
+            },
+            {
+              "v": "glass",
+              "n": "Black Glass",
+              "d": "Zephyr 30 inch, flat black glass front",
+              "url": "https://www.parkaveappliance.com/products/zep-zvte30abg"
+            },
+            {
+              "v": "steel",
+              "n": "Stainless",
+              "d": "Hauslane 30 inch, the same hood in stainless",
+              "url": "https://hauslane.com/products/uc-ps18?variant=12409615450186"
+            }
+          ]
+        },
+        {
+          "key": "cook",
+          "name": "Under Cooktop",
+          "options": [
+            {
+              "v": "conv",
+              "n": "Convection",
+              "d": "Sharp 24 inch convection microwave drawer. Replaces the microwave and the Breville",
+              "url": "https://shop.sharpusa.com/24-in-built-in-smart-convection-microwave-drawer-oven-smd2499fs/"
+            },
+            {
+              "v": "speed",
+              "n": "Speed Oven",
+              "d": "Bosch 30 inch speed oven. Replaces the microwave and the Breville",
+              "url": "https://www.bosch-home.com/us/en/product/cooking-baking/wall-ovens/speed-microwaves/HMC80152UC"
+            },
+            {
+              "v": "mw",
+              "n": "Microwave",
+              "d": "Sharp 30 inch microwave drawer over a pan drawer. The Breville stays",
+              "url": "https://shop.sharpusa.com/30-in-1-2-cu-ft-950w-sharp-stainless-steel-microwave-drawer-smd3070as/"
+            },
+            {
+              "v": "pans",
+              "n": "Pan Drawers",
+              "d": "Two deep drawers for pots and pans. The Breville stays"
+            }
+          ],
+          "sub": [
+            {
+              "key": "cookopen",
+              "keep": true,
+              "options": [
+                {
+                  "v": "closed",
+                  "n": "Closed"
+                },
+                {
+                  "v": "open",
+                  "n": "Open"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "trash",
+          "name": "Trash",
+          "options": [
+            {
+              "v": "closed",
+              "n": "Closed",
+              "d": "Slim pull-out beside the cooktop"
+            },
+            {
+              "v": "open",
+              "n": "Open",
+              "d": "Slim pull-out beside the cooktop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "main",
+      "name": "Main Counter",
+      "things": [
+        {
+          "key": "rack",
+          "name": "Pot Rack",
+          "options": [
+            {
+              "v": "none",
+              "n": "None"
+            },
+            {
+              "v": "grid",
+              "n": "Bridge",
+              "d": "Ceiling bridge across the corner with a hanging grid rack for 5 to 6 pans. Shown 24 by 12 inches, made to size. This Enclume is 30 inches, in steel",
+              "url": "https://enclume.com/products/dr5lc"
+            },
+            {
+              "v": "pipes",
+              "n": "Pipes",
+              "d": "Two 1 inch pipes, wall to wall, with 5 to 6 pans on drop chains. These are the wall flanges",
+              "url": "https://www.brassrails.com/product/angle-flange-363/"
+            }
+          ],
+          "sub": [
+            {
+              "key": "look",
+              "keep": true,
+              "options": [
+                {
+                  "v": "room",
+                  "n": "From the Room"
+                },
+                {
+                  "v": "up",
+                  "n": "Look Up"
+                }
+              ],
+              "pic": {
+                "up": "lookup"
+              }
+            }
+          ]
+        },
+        {
+          "key": "sink",
+          "name": "Corner Sink",
+          "pic": "sink",
+          "options": [
+            {
+              "v": "21",
+              "n": "21 Inch",
+              "d": "The size you have now"
+            },
+            {
+              "v": "24",
+              "n": "24 Inch",
+              "d": "Ruvati workstation, 24 by 19 inches",
+              "url": "https://www.ruvati.com/products/ruvati-24-inch-workstation-rounded-corners-undermount-ledge-kitchen-sink-with-accessories-rvh8324/"
+            },
+            {
+              "v": "26",
+              "n": "26 Inch",
+              "d": "Create Good, 26 by 19.5 inches",
+              "url": "https://www.creategoodsinks.com/products/26-workstation-sink-10-depth-single-bowl-offset-drain-reversible-5ls26c-10"
+            }
+          ],
+          "sub": [
+            {
+              "when": {
+                "sink": "21"
+              },
+              "multi": [
+                {
+                  "k": "soap",
+                  "n": "Soap"
+                },
+                {
+                  "k": "rinser",
+                  "n": "Rinser"
+                },
+                {
+                  "k": "plant",
+                  "n": "Plant"
+                }
+              ]
+            },
+            {
+              "multi": [
+                {
+                  "k": "board",
+                  "n": "Board"
+                },
+                {
+                  "k": "mat",
+                  "n": "Mat"
+                },
+                {
+                  "k": "soap",
+                  "n": "Soap"
+                },
+                {
+                  "k": "rinser",
+                  "n": "Rinser"
+                },
+                {
+                  "k": "plant",
+                  "n": "Plant"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "sides",
+          "name": "Cabinet Sides",
+          "pic": "sides",
+          "options": [
+            {
+              "v": "today",
+              "n": "As Is",
+              "d": "The holders you have now"
+            },
+            {
+              "v": "rails",
+              "n": "Rails",
+              "d": "Slim rails, lid brackets and a knife bar. Shown 10 inches wide, IKEA's rail needs cutting to fit",
+              "url": "https://www.ikea.com/us/en/p/hultarp-rail-polished-brass-color-50448776/"
+            },
+            {
+              "v": "yamazaki",
+              "n": "Yamazaki",
+              "d": "Thin black holders. This is the Yamazaki knife bar. They do not make the lid rack, hooks or board holder for a wall, so those come from other makers",
+              "url": "https://theyamazakihome.com/products/tower-magnetic-knife-rack?variant=42498957934679"
+            },
+            {
+              "v": "pegwhite",
+              "n": "White Pegs",
+              "d": "White steel pegboards. Shown 10 inches wide, IKEA's board is 14",
+              "url": "https://www.ikea.com/us/en/p/skadis-pegboard-white-50320805/"
+            },
+            {
+              "v": "pegblack",
+              "n": "Black Pegs",
+              "d": "Black steel pegboards. Shown 10 inches wide, IKEA's board is 14",
+              "url": "https://www.ikea.com/us/en/p/skadis-pegboard-black-80534372/"
+            }
+          ]
+        },
+        {
+          "key": "dish",
+          "name": "Dish Cabinet",
+          "options": [
+            {
+              "v": "shelves",
+              "n": "Shelves",
+              "d": "Plain white shelves"
+            },
+            {
+              "v": "drying",
+              "n": "Drying Rack",
+              "d": "Steel rack, drip tray and a quiet fan",
+              "url": "https://acinfinity.com/airplate-s3-quiet-cabinet-cooling-fan-6-with-speed-controller/"
+            }
+          ],
+          "pic": "dish"
+        },
+        {
+          "key": "dw",
+          "name": "Dishwasher",
+          "options": [
+            {
+              "v": "bosch",
+              "n": "One Door",
+              "d": "Bosch 800 with a third rack",
+              "url": "https://www.bosch-home.com/us/en/product/dishwashers/top-controls/SHX78CM5N"
+            },
+            {
+              "v": "drawers",
+              "n": "Two Drawers",
+              "d": "Fisher & Paykel, two drawers that run on their own",
+              "url": "https://www.fisherpaykel.com/us/dishwashing/built-in/series-9-contemporary-tall-double-dishdrawer-dishwasher-dd24ddftx9-n-82343.html"
+            }
+          ],
+          "sub": [
+            {
+              "key": "dwopen",
+              "keep": true,
+              "options": [
+                {
+                  "v": "closed",
+                  "n": "Closed"
+                },
+                {
+                  "v": "open",
+                  "n": "Open"
+                }
+              ],
+              "pic": {
+                "open": "dw"
+              }
+            }
+          ]
+        },
+        {
+          "key": "nook",
+          "name": "Oven Nook",
+          "options": [
+            {
+              "v": "breville",
+              "n": "Breville",
+              "d": "Your oven on a white quartz shelf. Goes with Microwave or Pan Drawers"
+            },
+            {
+              "v": "doors",
+              "n": "Doors",
+              "d": "Full height doors, more room for dishes"
+            },
+            {
+              "v": "garage",
+              "n": "Garage",
+              "d": "White door that lifts and tucks away"
+            },
+            {
+              "v": "fluted",
+              "n": "Fluted Garage",
+              "d": "The same lift-up door in fluted glass"
+            }
+          ],
+          "sub": [
+            {
+              "when": {
+                "nook": [
+                  "garage",
+                  "fluted"
+                ]
+              },
+              "key": "nookin",
+              "keep": true,
+              "options": [
+                {
+                  "v": "closed",
+                  "n": "Closed"
+                },
+                {
+                  "v": "charging",
+                  "n": "Charging"
+                },
+                {
+                  "v": "puja",
+                  "n": "Puja"
+                }
+              ],
+              "pic": {
+                "charging": "garage",
+                "puja": "garage"
+              }
+            }
+          ]
+        },
+        {
+          "key": "wall",
+          "name": "Pantry Wall",
+          "options": [
+            {
+              "v": "apothecary",
+              "n": "Apothecary",
+              "d": "Shallow white cabinet, 7 inches deep. This one comes 15 inches wide, so it takes two or a custom size",
+              "url": "https://www.wgwoodproducts.com/product/48-shaker-series-on-the-wall-cabinet-7-25-deep-inside/"
+            },
+            {
+              "v": "cafe",
+              "n": "Café Board",
+              "d": "Magnetic chalkboard with a 6 inch ledge. This board is the same size with a fancier gold frame",
+              "url": "https://kateandlaurel.com/products/leanna-framed-chalkboard?variant=43700179697731"
+            },
+            {
+              "v": "oak",
+              "n": "Oak",
+              "d": "Oak peg rail with a fold-down shelf. This is the shelf, 30 inches in white oak",
+              "url": "https://hammerandnailstudios.com/products/fold-down-wall-mount-floating-desk"
+            },
+            {
+              "v": "herbs",
+              "n": "Herbs",
+              "d": "Three tiers of herbs with a grow light. This is a similar brass rail, the pots are separate",
+              "url": "https://curatedhomedecor.com/products/brass-hanging-pot-rail-w-hooks?variant=50039126261974"
+            }
+          ]
+        },
+        {
+          "key": "door",
+          "name": "Pantry Door",
+          "options": [
+            {
+              "v": "glass",
+              "n": "Inward Glass",
+              "d": "One glass door that swings in, shown in fluted glass",
+              "url": "https://www.doortodoorco.com/products/single-lite-frosted-french-door-primed?variant=12599590420564"
+            },
+            {
+              "v": "split",
+              "n": "Split French",
+              "d": "Two 14 inch doors, half the swing. This is the style, 14 inches is a custom order",
+              "url": "https://www.doortodoorco.com/products/single-panel-shaker-style-door-primed"
+            },
+            {
+              "v": "bifold",
+              "n": "Solid Bifold",
+              "d": "Solid door, 28 by 80 inches, that folds flat",
+              "url": "https://www.doortodoorco.com/products/single-panel-shaker-style-bifold-door-primed?variant=42441512485034"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "name": "Side Counter",
+      "things": [
+        {
+          "key": "glass",
+          "name": "Glass",
+          "options": [
+            {
+              "v": "satin",
+              "n": "Satin",
+              "d": "Frosted flutes, hides the most",
+              "url": "https://www.bendheimcabinetglass.com/product-detail.cfm/Bendheim-Cabinet-Glass/European-Etched-Fluted/product_id/263"
+            },
+            {
+              "v": "narrow",
+              "n": "Narrow Reed",
+              "d": "Clear glass, fine 1/8 inch lines",
+              "url": "https://www.bendheimcabinetglass.com/product-detail.cfm/Bendheim-Cabinet-Glass/European-Clear-Flutini/product_id/267"
+            },
+            {
+              "v": "wide",
+              "n": "Wide Reed",
+              "d": "Clear glass, bold 3/4 inch waves",
+              "url": "https://www.bendheimcabinetglass.com/product-detail.cfm/Bendheim-Cabinet-Glass/European-Wide-Fluted/product_id/274"
+            }
+          ]
+        },
+        {
+          "key": "lower",
+          "name": "Lower Cabinets",
+          "options": [
+            {
+              "v": "keep",
+              "n": "Keep",
+              "d": "The cabinets you have now"
+            },
+            {
+              "v": "wine",
+              "n": "Wine Fridge",
+              "d": "Summit, 18 bottles, 15 inches wide",
+              "url": "https://www.pcrichard.com/summit-15-in-18-bottle-single-zone-built-in-wine-cellar-stainless-steel/ASDW1522.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fridge",
+      "name": "Fridge Wall",
+      "things": [
+        {
+          "key": "door",
+          "name": "Pantry Door",
+          "options": [
+            {
+              "v": "glass",
+              "n": "Inward Glass",
+              "d": "One glass door that swings in, shown in fluted glass",
+              "url": "https://www.doortodoorco.com/products/single-lite-frosted-french-door-primed?variant=12599590420564"
+            },
+            {
+              "v": "split",
+              "n": "Split French",
+              "d": "Two 14 inch doors, half the swing. This is the style, 14 inches is a custom order",
+              "url": "https://www.doortodoorco.com/products/single-panel-shaker-style-door-primed"
+            },
+            {
+              "v": "bifold",
+              "n": "Solid Bifold",
+              "d": "Solid door, 28 by 80 inches, that folds flat",
+              "url": "https://www.doortodoorco.com/products/single-panel-shaker-style-bifold-door-primed?variant=42441512485034"
+            }
+          ]
+        },
+        {
+          "key": "above",
+          "name": "Above Coffee",
+          "options": [
+            {
+              "v": "alcove",
+              "n": "Alcove",
+              "d": "One tall lit alcove"
+            },
+            {
+              "v": "shelves",
+              "n": "Shelves",
+              "d": "Two open shelves for cups"
+            },
+            {
+              "v": "door",
+              "n": "Door",
+              "d": "White door, no dust"
+            },
+            {
+              "v": "fluted",
+              "n": "Fluted Door",
+              "d": "Fluted glass door, hides most of it"
+            }
+          ]
+        },
+        {
+          "key": "lining",
+          "name": "Coffee Nook",
+          "options": [
+            {
+              "v": "white",
+              "n": "White",
+              "d": "Matches the cabinets"
+            },
+            {
+              "v": "charcoal",
+              "n": "Charcoal",
+              "d": "Echoes the dark tile"
+            }
+          ],
+          "sub": [
+            {
+              "key": "coffee",
+              "keep": true,
+              "options": [
+                {
+                  "v": "in",
+                  "n": "Tucked In"
+                },
+                {
+                  "v": "out",
+                  "n": "Pulled Out"
+                },
+                {
+                  "n": "Inside",
+                  "v": "inside"
+                }
+              ],
+              "pic": {
+                "inside": "coffee"
+              }
+            }
+          ]
+        },
+        {
+          "key": "below",
+          "name": "Below Coffee",
+          "options": [
+            {
+              "v": "wine",
+              "n": "Wine Fridge",
+              "d": "Kalamera, 18 bottles, 12 inches wide",
+              "url": "https://shopify.kalamera.com/products/kalamera-12-wine-refrigerator-18-bottle-built-in-or-freestanding-with-stainless-steel-double-layer-tempered-glass-door-and-temperature-memory-function"
+            },
+            {
+              "v": "drawers2",
+              "n": "2 Drawers",
+              "d": "Two deep drawers"
+            },
+            {
+              "v": "drawers3",
+              "n": "3 Drawers",
+              "d": "Knock box, mugs, then one deep drawer"
+            },
+            {
+              "v": "basket",
+              "n": "Basket",
+              "d": "One drawer over an open basket"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pics": {
+    "full": {
+      "today": "sources/real/full.jpg",
+      "layers": [
+        {
+          "src": "layers/v1_{light}_quartz.jpg",
+          "when": {
+            "stone": "quartz"
+          },
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "src": "layers/v1_{light}_current.jpg",
+          "when": {
+            "stone": "dark"
+          },
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "hood": "matte"
+          },
+          "src": "layers/v1_{light}_hood_hauslane.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "hood": "glass"
+          },
+          "src": "layers/v1_{light}_hood_zephyr.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "hood": "steel"
+          },
+          "src": "layers/v1_{light}_hood_slim.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "plant": true
+          },
+          "src": "layers/v1_{light}_plants.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_hw_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "cook": "speed",
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_imp_speed.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "cook": "speed",
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_imp_speed_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "cook": "mw",
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_imp_mw.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "cook": "mw",
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_imp_mw_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "cook": "pans",
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_imp_pans.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "cook": "pans",
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_imp_pans_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "ends": "waterfall",
+            "stone": "quartz"
+          },
+          "src": "layers/v1_{light}_end_waterfall.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "dw": "drawers"
+          },
+          "src": "layers/v1_{light}_dw_dishdrawer.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "grid",
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_rack_bridge_brass.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "grid",
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_rack_bridge_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "pipes",
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_rack_pipes_brass.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "pipes",
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_rack_pipes_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_rings_brass.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_rings_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "doors",
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_cubby_fulldoors.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "doors",
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_cubby_fulldoors_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "garage",
+            "metal": "brass"
+          },
+          "src": "layers/v1_{light}_cubby_garage.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "garage",
+            "metal": "black"
+          },
+          "src": "layers/v1_{light}_cubby_garage_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "fluted"
+          },
+          "src": "layers/v1_{light}_cubby_fluted.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "messy": true,
+            "stone": "quartz"
+          },
+          "src": "layers/v1_{light}_messy.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "messy": true,
+            "stone": "dark"
+          },
+          "src": "layers/v1_{light}_messy_dark.png",
+          "size": [
+            1344,
+            756
+          ]
+        }
+      ],
+      "w": 1344,
+      "h": 756
+    },
+    "main": {
+      "today": "sources/real/main.jpg",
+      "layers": [
+        {
+          "src": "layers/v6_{light}_quartz.jpg",
+          "when": {
+            "stone": "quartz"
+          },
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "src": "layers/v6_{light}_current.jpg",
+          "when": {
+            "stone": "dark"
+          },
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_hw_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "grid",
+            "metal": "brass"
+          },
+          "src": "layers/v6_{light}_rack_bridge_brass.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "grid",
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_rack_bridge_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "pipes",
+            "metal": "brass"
+          },
+          "src": "layers/v6_{light}_rack_pipes_brass.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "rack": "pipes",
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_rack_pipes_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "plant": true
+          },
+          "src": "layers/v6_{light}_plants.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "dw": "drawers"
+          },
+          "src": "layers/v6_{light}_dw_dishdrawer.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "ends": "waterfall",
+            "stone": "quartz"
+          },
+          "src": "layers/v6_{light}_end_waterfall.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "doors",
+            "metal": "brass"
+          },
+          "src": "layers/v6_{light}_cubby_fulldoors.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "doors",
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_cubby_fulldoors_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "garage",
+            "metal": "brass"
+          },
+          "src": "layers/v6_{light}_cubby_garage.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "garage",
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_cubby_garage_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "nook": "fluted"
+          },
+          "src": "layers/v6_{light}_cubby_fluted.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "wall": "apothecary",
+            "metal": "brass"
+          },
+          "src": "layers/v6_{light}_wall_apothecary.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "wall": "apothecary",
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_wall_apothecary_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "wall": "cafe"
+          },
+          "src": "layers/v6_{light}_wall_cafe.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "wall": "oak"
+          },
+          "src": "layers/v6_{light}_wall_utility.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "wall": "herbs"
+          },
+          "src": "layers/v6_{light}_wall_herbs.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "door": "glass",
+            "metal": "brass"
+          },
+          "src": "layers/v6_{light}_door_inward.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "door": "glass",
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_door_inward_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "door": "bifold",
+            "metal": "brass"
+          },
+          "src": "layers/v6_{light}_door_bifold.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "door": "bifold",
+            "metal": "black"
+          },
+          "src": "layers/v6_{light}_door_bifold_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "src": "layers/v6_{light}_messy.png",
+          "when": {
+            "messy": true
+          },
+          "size": [
+            1344,
+            756
+          ]
+        }
+      ],
+      "w": 1344,
+      "h": 756
+    },
+    "side": {
+      "today": "sources/real/side.jpg",
+      "layers": [
+        {
+          "src": "layers/v5_{light}_quartz.jpg",
+          "when": {
+            "stone": "quartz"
+          },
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "src": "layers/v5_{light}_current.jpg",
+          "when": {
+            "stone": "dark"
+          },
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "glass": "narrow"
+          },
+          "src": "layers/v5_{light}_glass_narrowreed.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "glass": "wide"
+          },
+          "src": "layers/v5_{light}_glass_widereed.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "ends": "waterfall",
+            "stone": "quartz"
+          },
+          "src": "layers/v5_{light}_end_waterfall.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "metal": "black"
+          },
+          "src": "layers/v5_{light}_hw_black.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "lower": "wine"
+          },
+          "src": "layers/v5_{light}_lower_deeper_wine.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "src": "layers/v5_{light}_messy.png",
+          "when": {
+            "messy": true
+          },
+          "size": [
+            1344,
+            756
+          ]
+        }
+      ],
+      "w": 1344,
+      "h": 756
+    },
+    "fridge": {
+      "today": "sources/real/fridge.jpg",
+      "layers": [
+        {
+          "src": "layers/v3_{light}_base.jpg",
+          "when": {},
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "door": "glass"
+          },
+          "src": "layers/v3_{light}_door_inward.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "door": "bifold"
+          },
+          "src": "layers/v3_{light}_door_bifold.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "below": "drawers2"
+          },
+          "src": "layers/v3_{light}_bot_2drawers.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "below": "drawers3"
+          },
+          "src": "layers/v3_{light}_bot_3drawers.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "below": "basket"
+          },
+          "src": "layers/v3_{light}_bot_1drawer.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "lining": "charcoal",
+            "coffee": "in"
+          },
+          "src": "layers/v3_{light}_mid_accent.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "coffee": "out",
+            "lining": "white"
+          },
+          "src": "layers/v3_{light}_mid_pullout_white.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "coffee": "out",
+            "lining": "charcoal"
+          },
+          "src": "layers/v3_{light}_mid_pullout.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "above": "alcove",
+            "lining": "charcoal"
+          },
+          "src": "layers/v3_{light}_top_accent_1s.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "above": "shelves",
+            "lining": "white"
+          },
+          "src": "layers/v3_{light}_top_white_2s.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "above": "shelves",
+            "lining": "charcoal"
+          },
+          "src": "layers/v3_{light}_top_accent_2s.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "above": "door"
+          },
+          "src": "layers/v3_{light}_top_closed.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "when": {
+            "above": "fluted"
+          },
+          "src": "layers/v3_{light}_top_fluted.png",
+          "size": [
+            1344,
+            756
+          ]
+        },
+        {
+          "src": "layers/v3_{light}_messy.png",
+          "when": {
+            "messy": true
+          },
+          "size": [
+            1344,
+            756
+          ]
+        }
+      ],
+      "w": 1344,
+      "h": 756
+    },
+    "sink": {
+      "today": "sources/real/sink.jpg",
+      "layers": [
+        {
+          "src": "layers/v2_{light}_base.jpg",
+          "when": {
+            "stone": "quartz"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "layers/v2_{light}_dark.jpg",
+          "when": {
+            "stone": "dark"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "sink": "21"
+          },
+          "src": "layers/v2_{light}_sink_21.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "sink": "26"
+          },
+          "src": "layers/v2_{light}_sink_26.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "board": true,
+            "sink": "24"
+          },
+          "src": "layers/v2_{light}_feat_board.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "board": true,
+            "sink": "26"
+          },
+          "src": "layers/v2_{light}_feat_board_26.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "mat": true,
+            "sink": "24"
+          },
+          "src": "layers/v2_{light}_feat_mat.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "mat": true,
+            "sink": "26"
+          },
+          "src": "layers/v2_{light}_feat_mat_26.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "soap": true
+          },
+          "src": "layers/v2_{light}_feat_soaps.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "rinser": true
+          },
+          "src": "layers/v2_{light}_feat_rinser.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "plant": true
+          },
+          "src": "layers/v2_{light}_plants.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "metal": "black"
+          },
+          "src": "layers/v2_{light}_hw_black.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "rack": "grid",
+            "metal": "brass"
+          },
+          "src": "layers/v2_{light}_rack_bridge_brass.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "rack": "grid",
+            "metal": "black"
+          },
+          "src": "layers/v2_{light}_rack_bridge_black.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "rack": "pipes",
+            "metal": "brass"
+          },
+          "src": "layers/v2_{light}_rack_pipes_brass.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "rack": "pipes",
+            "metal": "black"
+          },
+          "src": "layers/v2_{light}_rack_pipes_black.png",
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "when": {
+            "dw": "drawers"
+          },
+          "src": "layers/v2_{light}_dw_dishdrawer.png",
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "w": 675,
+      "h": 1200
+    },
+    "stove": {
+      "today": "sources/real/stove.jpg",
+      "layers": [
+        {
+          "src": "layers/stove_{light}_quartz.jpg",
+          "when": {
+            "stone": "quartz"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_dark.jpg",
+          "when": {
+            "stone": "dark"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_hood_glass.png",
+          "when": {
+            "hood": "glass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_hood_steel.png",
+          "when": {
+            "hood": "steel"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_hw_black.png",
+          "when": {
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_cook_speed.png",
+          "when": {
+            "cook": "speed",
+            "cookopen": "closed",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_cook_speed_black.png",
+          "when": {
+            "cook": "speed",
+            "cookopen": "closed",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_cook_mw.png",
+          "when": {
+            "cook": "mw",
+            "cookopen": "closed",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_cook_mw_black.png",
+          "when": {
+            "cook": "mw",
+            "cookopen": "closed",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_cook_pans.png",
+          "when": {
+            "cook": "pans",
+            "cookopen": "closed",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_cook_pans_black.png",
+          "when": {
+            "cook": "pans",
+            "cookopen": "closed",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_end_waterfall.png",
+          "when": {
+            "ends": "waterfall",
+            "stone": "quartz"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_conv.png",
+          "when": {
+            "cook": "conv",
+            "cookopen": "open",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_conv_black.png",
+          "when": {
+            "cook": "conv",
+            "cookopen": "open",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_speed.png",
+          "when": {
+            "cook": "speed",
+            "cookopen": "open",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_speed_black.png",
+          "when": {
+            "cook": "speed",
+            "cookopen": "open",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_mw.png",
+          "when": {
+            "cook": "mw",
+            "cookopen": "open",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_mw_black.png",
+          "when": {
+            "cook": "mw",
+            "cookopen": "open",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_pans.png",
+          "when": {
+            "cook": "pans",
+            "cookopen": "open",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_pans_black.png",
+          "when": {
+            "cook": "pans",
+            "cookopen": "open",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_trash.png",
+          "when": {
+            "trash": "open",
+            "metal": "brass"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_open_trash_black.png",
+          "when": {
+            "trash": "open",
+            "metal": "black"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_messy_quartz.png",
+          "when": {
+            "messy": true,
+            "stone": "quartz"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        },
+        {
+          "src": "layers/stove_{light}_messy_dark.png",
+          "when": {
+            "messy": true,
+            "stone": "dark"
+          },
+          "size": [
+            756,
+            1344
+          ]
+        }
+      ],
+      "w": 756,
+      "h": 1344
+    },
+    "cook": {
+      "layers": [
+        {
+          "src": "img/open-sharp-conv-mw.jpg",
+          "when": {
+            "cook": "conv"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/open-speed-sheet-drawer.jpg",
+          "when": {
+            "cook": "speed"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/open-mw-pan-drawer.jpg",
+          "when": {
+            "cook": "mw"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/stove-open-pans.jpg",
+          "when": {
+            "cook": "pans"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "w": 675,
+      "h": 1200
+    },
+    "dw": {
+      "layers": [
+        {
+          "src": "img/open-bosch-dw.jpg",
+          "when": {
+            "dw": "bosch"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/open-dishdrawer-dw.jpg",
+          "when": {
+            "dw": "drawers"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "w": 675,
+      "h": 1200
+    },
+    "dish": {
+      "layers": [
+        {
+          "src": "img/open-dish-cab-clean.jpg",
+          "when": {
+            "dish": "shelves"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/sink-finnish.jpg",
+          "when": {
+            "dish": "drying"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "w": 675,
+      "h": 1200
+    },
+    "garage": {
+      "layers": [
+        {
+          "src": "img/open-cubby-charging.jpg",
+          "when": {
+            "nookin": "charging"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/open-cubby-puja.jpg",
+          "when": {
+            "nookin": "puja"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "w": 675,
+      "h": 1200
+    },
+    "trash": {
+      "layers": [
+        {
+          "src": "img/open-narrow-trash-full.jpg",
+          "when": {
+            "trash": "open"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "w": 675,
+      "h": 1200
+    },
+    "coffee": {
+      "layers": [
+        {
+          "src": "img/open-fridge-coffee-wine.jpg",
+          "when": {
+            "below": "wine"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/open-fridge-coffee-drawers.jpg",
+          "when": {
+            "below": "basket"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/open-fridge-coffee-drawers.jpg",
+          "when": {
+            "below": "drawers2"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/open-fridge-coffee-drawers.jpg",
+          "when": {
+            "below": "drawers3"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "w": 675,
+      "h": 1200
+    },
+    "lookup": {
+      "layers": [
+        {
+          "src": "img/fpv-bare.jpg",
+          "when": {
+            "rack": "none"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/fpv-bridge-{metal}.jpg",
+          "when": {
+            "rack": "grid"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        },
+        {
+          "src": "img/fpv-pipes-{metal}.jpg",
+          "when": {
+            "rack": "pipes"
+          },
+          "size": [
+            675,
+            1200
+          ]
+        }
+      ],
+      "today": "img/fpv-bare.jpg",
+      "w": 675,
+      "h": 1200
+    },
+    "sides": {
+      "layers": [
+        {
+          "src": "img/cab-sides-current.jpg",
+          "when": {
+            "sides": "today"
+          },
+          "size": [
+            1280,
+            1162
+          ]
+        },
+        {
+          "src": "img/cab-sides-rails-{metal}.jpg",
+          "when": {
+            "sides": "rails"
+          },
+          "size": [
+            1280,
+            1162
+          ]
+        },
+        {
+          "src": "img/cab-sides-yamazaki.jpg",
+          "when": {
+            "sides": "yamazaki"
+          },
+          "size": [
+            1280,
+            1162
+          ]
+        },
+        {
+          "src": "img/cab-sides-pegboard-white.jpg",
+          "when": {
+            "sides": "pegwhite"
+          },
+          "size": [
+            1280,
+            1162
+          ]
+        },
+        {
+          "src": "img/cab-sides-pegboard-black.jpg",
+          "when": {
+            "sides": "pegblack"
+          },
+          "size": [
+            1280,
+            1162
+          ]
+        }
+      ],
+      "today": "img/cab-sides-current.jpg",
+      "w": 1280,
+      "h": 1162
+    }
+  },
+  "values": {
+    "light": [
+      "morning",
+      "night"
+    ],
+    "stone": [
+      "quartz",
+      "dark"
+    ],
+    "ends": [
+      "straight",
+      "waterfall"
+    ],
+    "metal": [
+      "brass",
+      "black"
+    ],
+    "hood": [
+      "matte",
+      "glass",
+      "steel"
+    ],
+    "cook": [
+      "conv",
+      "speed",
+      "mw",
+      "pans"
+    ],
+    "cookopen": [
+      "closed",
+      "open"
+    ],
+    "trash": [
+      "closed",
+      "open"
+    ],
+    "rack": [
+      "none",
+      "grid",
+      "pipes"
+    ],
+    "look": [
+      "room",
+      "up"
+    ],
+    "sink": [
+      "21",
+      "24",
+      "26"
+    ],
+    "sides": [
+      "today",
+      "rails",
+      "yamazaki",
+      "pegwhite",
+      "pegblack"
+    ],
+    "dish": [
+      "shelves",
+      "drying"
+    ],
+    "dw": [
+      "bosch",
+      "drawers"
+    ],
+    "dwopen": [
+      "closed",
+      "open"
+    ],
+    "nook": [
+      "breville",
+      "doors",
+      "garage",
+      "fluted"
+    ],
+    "nookin": [
+      "closed",
+      "charging",
+      "puja"
+    ],
+    "wall": [
+      "apothecary",
+      "cafe",
+      "oak",
+      "herbs"
+    ],
+    "door": [
+      "glass",
+      "split",
+      "bifold"
+    ],
+    "glass": [
+      "satin",
+      "narrow",
+      "wide"
+    ],
+    "lower": [
+      "keep",
+      "wine"
+    ],
+    "above": [
+      "alcove",
+      "shelves",
+      "door",
+      "fluted"
+    ],
+    "lining": [
+      "white",
+      "charcoal"
+    ],
+    "coffee": [
+      "in",
+      "out",
+      "inside"
+    ],
+    "below": [
+      "wine",
+      "drawers2",
+      "drawers3",
+      "basket"
+    ]
+  },
+  "stamp": "e7a82a8250"
+}
